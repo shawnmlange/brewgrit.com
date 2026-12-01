@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Brew Grit · Lab to fab. Idea to revenue.">
 <meta name="twitter:description" content="Fractional executives for founders in tech, automation and AI.">
 <meta name="twitter:image" content="https://brewgrit.com/img/og-image.png">
-<meta name="description" content="Brew Grit is a fractional-executive practice for founders in tech, automation and AI, from software agents to Physical AI, pre-seed to Series B. Lab to fab, idea to revenue. Led by Chief Grit Officer Shawn Lange, founder of Lab2Fab (acquired by Middleby).">
+<meta name="description" content="Brew Grit is a fractional-executive practice for founders in tech, automation and AI, from software agents to Physical AI, pre-seed to acquisition. Lab to fab, idea to revenue. Led by Chief Grit Officer Shawn Lange, founder of Lab2Fab (acquired by Middleby).">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -216,7 +216,6 @@ section :is(p,li,h3,.result,.award,.proof) a:not(.btn):hover,.hero .lede a:hover
 .product .vid.still .play{display:none}
 .product .nophoto{display:grid;place-items:center;margin:-18px -18px 6px;aspect-ratio:16/9;background:linear-gradient(135deg,var(--ink-2),var(--ink-3));border-bottom:1px solid var(--ink-3);font-family:var(--font-display);font-size:34px;letter-spacing:.06em;color:var(--gauge);text-transform:uppercase}
 
-
 /* NOW / HYPHEN */
 .now{display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(24px,4vw,56px);align-items:start}
 @media (max-width:900px){.now{grid-template-columns:1fr}}
@@ -280,6 +279,115 @@ footer{padding:28px 0 40px}
 .tb b{display:block;color:var(--bone);font-weight:500}
 .tb a:hover{color:var(--amber)}
 @media (max-width:760px){.tb{grid-template-columns:1fr 1fr}.tb div:nth-child(odd){border-left:0}.tb div:nth-child(n+3){border-top:1px solid var(--ink-3)}}
+
+/* ---- Rev J: James's feedback + Scott call ---- */
+.nav a.navcta{background:var(--amber);color:var(--ink);padding:9px 14px;font-weight:500}
+.nav a.navcta:hover{background:var(--bone);color:var(--ink)}
+.hero h1.slogan{font-size:clamp(46px,6.6vw,96px)}
+.textlink{font-family:var(--font-mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--bone);text-decoration:none;align-self:center;padding:13px 4px}
+.textlink:hover{color:var(--amber)}
+.reassure{margin:16px 0 0}
+.stats .wrap{grid-template-columns:repeat(4,1fr)}
+.stats .logos{grid-column:1/-1;margin:0;padding:16px 0;border-bottom:1px solid var(--ink-3);color:var(--bone);line-height:1.8}
+.stats .logos span{color:var(--amber);margin-right:10px}
+.stats .logos + .stat{border-left:0;padding-left:0}
+.aside{margin:24px 0 0;max-width:80ch;font-size:15.5px;color:var(--bone-2)}
+.aside strong{color:var(--bone);font-weight:500}
+.japan{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,48px);border:1px solid var(--amber);background:var(--ink-2);padding:clamp(22px,3vw,36px);margin-bottom:18px}
+.japan .seat,.rooms .seat{color:var(--amber);display:block;margin-bottom:10px}
+.japan h3{font-size:clamp(30px,3.4vw,44px)}
+.japan p{color:var(--bone-2);margin:14px 0 0;font-size:16px}
+.japan .pts{display:flex;flex-direction:column;gap:18px}
+.japan .pts div{border-top:2px solid var(--ink-3);padding-top:12px}
+.japan .pts div:first-child{border-color:var(--amber)}
+.japan .pts b{font-family:var(--font-display);font-size:22px;text-transform:uppercase;letter-spacing:.02em;font-weight:700}
+.japan .pts p{margin:6px 0 0;font-size:15px}
+.rooms{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--ink-3);border:1px solid var(--ink-3)}
+.rooms div{background:var(--ink);padding:20px}
+.rooms h3{font-size:24px}
+.rooms p{margin:10px 0 0;font-size:14.5px;color:var(--bone-2)}
+@media (max-width:980px){.rooms{grid-template-columns:1fr 1fr}.japan{grid-template-columns:1fr}}
+@media (max-width:600px){.rooms{grid-template-columns:1fr}}
+.cell .big{font-family:var(--font-display);font-size:clamp(28px,2.6vw,36px);font-weight:700;text-transform:uppercase;color:var(--amber);line-height:1}
+details.allcells,details.fullstory{margin-top:22px;border:1px solid var(--ink-3)}
+details.allcells>summary,details.fullstory>summary,details.more>summary{cursor:pointer;list-style:none;font-family:var(--font-display);font-size:26px;font-weight:700;text-transform:uppercase;letter-spacing:.02em;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+details>summary::-webkit-details-marker{display:none}
+details.allcells>summary .mono,details.fullstory>summary .mono{color:var(--amber)}
+details[open]>summary .mono{opacity:.6}
+details.allcells .cells{border:0;border-top:1px solid var(--ink-3)}
+details.fullstory .story{padding:24px 20px}
+details.more>summary{font-family:var(--font-mono);font-size:12px;letter-spacing:.1em;color:var(--amber);padding:0}
+details.more p{margin-top:10px}
+.partners{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.partner .init{display:grid;place-items:center;background:var(--ink-3);font-family:var(--font-display);font-size:34px;font-weight:700;color:var(--bone)}
+.aboutshort{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,4vw,56px);align-items:start}
+.aboutshort .cgo{margin:0}
+.aboutshort .cgo img{width:200px;height:200px;object-fit:cover;border-radius:50%;border:2px solid var(--amber);cursor:zoom-in}
+.aboutshort .cgo figcaption{display:none}
+.aboutshort .pull{font-family:var(--font-display);font-size:clamp(34px,4vw,54px);font-weight:700;text-transform:uppercase;line-height:.95;margin:0 0 18px;color:var(--amber)}
+.aboutshort .bio{font-size:19px;color:var(--bone);max-width:62ch;margin:0 0 22px}
+.aboutshort .why{border-left:3px solid var(--amber);padding:6px 0 6px 18px}
+.aboutshort .why .k{font-family:var(--font-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);display:block;margin-bottom:6px}
+.aboutshort .why p{font-size:17px;color:var(--bone-2);margin:0}
+.aboutshort .why p.big{font-family:var(--font-display);font-size:clamp(26px,2.6vw,34px);font-weight:700;text-transform:uppercase;line-height:1;color:var(--bone);margin:0 0 8px}
+@media (max-width:760px){.aboutshort{grid-template-columns:1fr}.aboutshort .cgo img{width:140px;height:140px}}
+.contact .links{margin-top:24px}
+.ask{display:flex;flex-direction:column;gap:14px;border:1px solid var(--ink-3);background:var(--ink-2);padding:24px}
+.ask .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ask label{display:flex;flex-direction:column;gap:6px;font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--bone-2)}
+.ask input,.ask select,.ask textarea{font:16px var(--font-body,inherit);color:var(--bone);background:var(--ink);border:1px solid var(--ink-3);padding:12px;min-height:46px;text-transform:none;letter-spacing:0}
+.ask input:focus,.ask select:focus,.ask textarea:focus{outline:2px solid var(--amber);outline-offset:1px}
+.ask .btn{align-self:flex-start;cursor:pointer;font-size:14px;padding:15px 22px}
+.ask .err{margin:0;color:var(--amber);font-size:14px;min-height:1em}
+.ask .note{margin:0}
+@media (max-width:600px){.ask .row{grid-template-columns:1fr}}
+.partners{grid-template-columns:repeat(2,1fr)}
+@media (max-width:860px){.partners{grid-template-columns:1fr}}
+.partner.lead{border-color:var(--amber)}
+.partner.lead .face{border:2px solid var(--amber);cursor:zoom-in}
+.grouphead{margin:36px 0 14px;color:var(--bone-2)}
+.grouphead b{color:var(--amber);font-weight:500}
+#launches .intro{margin-bottom:10px}
+#launches .product .nophoto{font-size:28px;text-align:center;padding:0 10px}
+.product .pimg{margin:-18px -18px 6px;aspect-ratio:16/9;overflow:hidden;border-bottom:1px solid var(--ink-3);background:var(--ink-2)}
+.product .pimg img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in}
+.product .pimg.light{background:#fff}
+.product .pimg.light img{object-fit:contain}
+.engagements .product .role{margin-top:auto;padding-top:12px;border-top:1px dashed var(--ink-3);font-size:14.5px;color:var(--bone)}
+.engagements .product .role b{color:var(--amber);font-weight:500}
+.stats .wrap{grid-template-columns:repeat(5,1fr)}
+@media (max-width:980px){.stats .wrap{grid-template-columns:repeat(2,1fr)}}
+.engagements{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1100px){.engagements{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.engagements{grid-template-columns:1fr}}
+.engagements .product h3 a{color:inherit;text-decoration:none}
+.logowall{border:1px solid var(--ink-3);background:var(--ink-2);display:flex;flex-direction:column}
+.logowall .lw-head,.logowall .lw-foot{margin:0;padding:14px 18px;color:var(--bone-2)}
+.logowall .lw-head{border-bottom:1px solid var(--ink-3)}
+.logowall .lw-foot{border-top:1px solid var(--ink-3)}
+.logowall b{color:var(--amber);font-weight:500}
+.logowall ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;flex:1;gap:1px;background:var(--ink-3)}
+.logowall li{background:var(--ink-2);display:grid;place-items:center;min-height:112px;padding:18px}
+.logowall img{max-width:78%;width:auto;object-fit:contain;opacity:.92}
+.stats .logos + .stat{border-left:inherit}
+.rooms{grid-template-columns:repeat(5,1fr)}
+@media (max-width:1100px){.rooms{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.rooms{grid-template-columns:1fr}}
+#services .products{grid-template-columns:repeat(5,1fr)}
+@media (max-width:1200px){#services .products{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}}
+.proof b.who{color:var(--bone);font-weight:600}
+.logowall ul{grid-template-columns:repeat(3,1fr)}
+.logowall li{min-height:100px;padding:14px}
+.logowall img{max-width:84%}
+#services .products{grid-template-columns:repeat(3,1fr)}
+@media (max-width:1000px){#services .products{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){#services .products{grid-template-columns:1fr}}
+.rooms{grid-template-columns:repeat(3,1fr)}
+@media (max-width:900px){.rooms{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.rooms{grid-template-columns:1fr}}
+.partner .tags span{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--ink-3);padding:5px 10px;color:var(--bone-2)}
+#products .products.all{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+#products .grouphead:first-of-type{margin-top:28px}
 </style>
 </head>
 <body>
@@ -289,12 +397,10 @@ footer{padding:28px 0 40px}
     <a class="wordmark" href="#top"><img class="mark" src="img/logo.png" alt=""><img class="word" src="img/brewgrit-text-white.png" alt="Brew Grit"></a>
     <ul>
       <li><a href="#services">Services</a></li>
-      <li><a href="#network">Network</a></li>
-      <li><a href="#work">Case studies</a></li>
-      <li><a href="#products">Products</a></li>
-      <li><a href="#patents">Patents</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#serve">Who we serve</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#crew">Crew</a></li>
+      <li><a class="navcta" href="#contact">Book a call</a></li>
     </ul>
   </div>
 </nav>
@@ -302,82 +408,131 @@ footer{padding:28px 0 40px}
 <header class="hero" id="top">
   <div class="wrap">
     <div>
-      <p class="mono">Brew Grit &nbsp;·&nbsp; Fractional executives for founders in tech, automation &amp; AI &nbsp;·&nbsp; San Francisco Bay Area &amp; Japan</p>
-      <h1>Lab to fab.<span>Idea to revenue.</span></h1>
-      <p class="why-line">Grit earned over a lifetime is worth more shared.</p>
-      <p class="lede">That is why Brew Grit exists. Every founder carries a few problems no hire has fixed yet: the system that will not ship, the pipeline that will not close, the round that will not come together, the role nobody can fill. <strong>Brew Grit finds those pain points, names them plainly, and puts an operator who has solved them before in the seat until they are solved.</strong> Chief Grit Officer <strong>Shawn Lange</strong> founded Lab2Fab, built the robotic work cells on the floor at <a href="https://www.apple.com" target="_blank" rel="noopener">Apple</a>, <a href="https://www.tesla.com" target="_blank" rel="noopener">Tesla</a> and <a href="https://www.spacex.com" target="_blank" rel="noopener">SpaceX</a>, sold the company to <a href="https://www.middleby.com" target="_blank" rel="noopener">The Middleby Corporation</a> and ran it as a division for eight years. Tech, automation and AI, from software agents to Physical AI. Pre-seed to Series B.</p>
+      <p class="mono">Brew Grit &nbsp;·&nbsp; Fractional CXO &nbsp;·&nbsp; USA &amp; Japan</p>
+      <h1 class="slogan">A lifetime of grit earned<span>is worth more shared.</span></h1>
+      <p class="why-line">Operators who have built, scaled and sold companies, in the seat you cannot fill yet.</p>
+      <p class="lede">Chief Grit Officer <strong>Shawn Lange</strong> founded Lab2Fab, built robotic work cells for <a href="https://www.apple.com" target="_blank" rel="noopener">Apple</a>, <a href="https://www.tesla.com" target="_blank" rel="noopener">Tesla</a> and <a href="https://www.spacex.com" target="_blank" rel="noopener">SpaceX</a>, sold the company to <a href="https://www.middleby.com" target="_blank" rel="noopener">Middleby</a> and ran it as a division for eight years. He and the Brew Grit Crew take the seat and stay until the problem is solved.</p>
       <div class="cta">
-        <a class="btn primary" href="mailto:shawn@brewgrit.com?subject=Intro%20call%20with%20Brew%20Grit">Book an intro call</a>
-        <a class="btn" href="#services">What we do</a>
-        <a class="btn" href="#work">See the work</a>
+        <a class="btn primary" href="#contact">Book a 30-minute call</a>
+        <a class="textlink" href="#work">See the work →</a>
       </div>
+      <p class="mono reassure">No deck required. If it is not a fit, we will say so. &nbsp;·&nbsp; Lab to fab. Idea to revenue.</p>
     </div>
-    <figure class="herofig">
-      <img src="img/spacex-cell-hero.jpg" alt="Robotic tack-welding cell built by Lab2Fab for SpaceX, with a six-axis arm over the thruster-body fixture" data-cap="SpaceX thruster-body tack-welding cell, Lab2Fab shop, Fremont">
-      <figcaption class="mono">L2F-003 · <b>SpaceX</b> work cell, pre-ship · Fremont</figcaption>
-    </figure>
+    <div class="logowall" aria-label="Companies the Crew has built for and worked with">
+      <p class="mono lw-head">The Crew has built for <b>and advised</b></p>
+      <ul>
+        <li><img src="img/logo-apple.png" alt="Apple" style="height:58px" loading="eager"></li>
+        <li><img src="img/logo-tesla.png" alt="Tesla" style="height:62px" loading="eager"></li>
+        <li><img src="img/logo-spacex.png" alt="SpaceX" style="height:22px" loading="eager"></li>
+        <li><img src="img/logo-middleby.png" alt="The Middleby Corporation" style="height:18px" loading="eager"></li>
+        <li><img src="img/logo-mitsubishi-electric.png" alt="Mitsubishi Electric" style="height:46px" loading="eager"></li>
+        <li><img src="img/logo-huggies.png" alt="Huggies" style="height:34px" loading="eager"></li>
+        <li><img src="img/logo-delsey.png" alt="Delsey Paris" style="height:30px" loading="eager"></li>
+        <li><img src="img/logo-ziploc.png" alt="Ziploc" style="height:48px" loading="eager"></li>
+        <li><img src="img/logo-applied-materials.png" alt="Applied Materials" style="height:40px" loading="eager"></li>
+      </ul>
+      <p class="mono lw-foot">Experience you bring into the boardroom · <b>USA &amp; Japan</b></p>
+    </div>
   </div>
 </header>
 
 <div class="stats" aria-label="By the numbers">
   <div class="wrap">
-    <div class="stat"><b>7</b><span class="mono">Granted U.S. patents</span></div>
-    <div class="stat"><b>80</b><span class="mono">Robots in one factory, deployed in China</span></div>
-    <div class="stat"><b>1,000%</b><span class="mono">Revenue growth in 3 years · <a href="https://www.inc.com/profile/l2f" target="_blank" rel="noopener">Inc. 5000 #237</a></span></div>
-    <div class="stat"><b>1st</b><span class="mono">RIA-certified robot integrator in California</span></div>
+    <div class="stat"><b>16+</b><span class="mono">Client projects and engagements: 12 automation builds, 4 companies in the seat now</span></div>
+    <div class="stat"><b>12+</b><span class="mono">Products taken to market at Middleby, Mitsubishi Electric, Evo, Huggies and Ziploc</span></div>
+    <div class="stat"><b>2+</b><span class="mono">Exits to Middleby (NASDAQ: MIDD): Lab2Fab, 2017 · Evo, 2018</span></div>
+    <div class="stat"><b>7+</b><span class="mono">Granted U.S. patents, portfolio built with the Crew’s IP counsel</span></div>
+    <div class="stat"><b>20+</b><span class="mono">Years coaching NBA players, Olympians and the U.S. Navy to perform under pressure</span></div>
   </div>
 </div>
 
 <section id="services">
   <div class="wrap">
     <div class="titleblock">
-      <h2>Fractional, in whatever seat you need</h2>
-      <div class="rev mono">Fractional CXO · Pre-seed to Series B<br><b>Tech · Automation · Physical AI &amp; agentic AI</b></div>
+      <h2>Where is it stuck?</h2>
+      <div class="rev mono">Fractional CXO · Pre-seed to acquisition<br><b>Tech · Automation · Physical AI · Consumer brands</b></div>
     </div>
-    <p class="intro">Founders in tech, automation and AI play every role until they can afford to hire for it. Brew Grit fills the gap with an executive who has actually held the seat: three engineering degrees, a company founded, scaled and sold, eight years running a division inside a public company. <strong>Tell us where it hurts this quarter and that is where we start.</strong></p>
+    <p class="intro">Every founder carries a few problems no hire has fixed yet. <strong>Tell us where it hurts this quarter. That is where we start, and the Crew member who has fixed it before takes the seat.</strong></p>
     <div class="products">
       <article class="product svc">
-        <span class="seat">Fractional CRO / CGO</span><h3>Topline revenue</h3>
-        <ul><li>First enterprise customers and the pilots that convert</li><li>Pricing, proposals and deal structure for capital equipment</li><li>A GTM system that runs: CRM, enrichment, quoting, forecasting</li><li>Channel, distribution and OEM partnerships, including Japan</li></ul>
-        <div class="proof"><span>Proof</span>L2F revenue up 1,000% in three years. <a href="https://www.usehyphen.com" target="_blank" rel="noopener">Hyphen</a>'s AI-driven GTM stack built from zero.</div>
+        <span class="seat">Fractional CRO / CGO</span><h3>The pipeline won’t close.</h3>
+        <ul><li>First enterprise customers, and pilots that convert</li><li>Pricing and deal structure for capital equipment</li><li>A GTM system that runs: CRM, enrichment, quoting, forecasting</li></ul>
+        <div class="proof"><span>Proof</span>Lab2Fab: 1,389% three-year revenue growth, No. 237 on the <a href="https://www.inc.com/profile/l2f" target="_blank" rel="noopener">2016 Inc. 500</a> and the 2nd-fastest-growing private engineering firm in the U.S. <a href="https://www.usehyphen.com" target="_blank" rel="noopener">Hyphen</a>’s GTM system built from zero.</div>
       </article>
       <article class="product svc">
-        <span class="seat">Fractional CTO / VP Engineering</span><h3>Tough automation &amp; AI systems</h3>
-        <ul><li>Prototype to production: DFM, controls, safety, certification (NSF, UL, RIA)</li><li>Robotic work-cell and line architecture, vendor and integrator selection</li><li>AI that has to earn its keep, from software agents on the sales floor to Physical AI in the kitchen or the plant</li><li>Design reviews with someone who has shipped to <a href="https://www.tesla.com" target="_blank" rel="noopener">Tesla</a> and <a href="https://www.spacex.com" target="_blank" rel="noopener">SpaceX</a></li><li>Hands-on when it counts: commissioning weekends included</li></ul>
-        <div class="proof"><span>Proof</span>Twelve client work cells below. Seven U.S. patents.</div>
+        <span class="seat">Fractional CTO / VP Engineering</span><h3>The system won’t ship.</h3>
+        <ul><li>Prototype to production: DFM, controls, safety, certification (NSF, UL, RIA)</li><li>Work-cell and line architecture, vendor and integrator selection</li><li>Hands-on when it counts, commissioning weekends included</li></ul>
+        <div class="proof"><span>Proof</span>Twelve client work cells. Seven granted U.S. patents.</div>
       </article>
       <article class="product svc">
-        <span class="seat">Fractional COO / Chief of Staff</span><h3>Fundraising &amp; talent</h3>
-        <ul><li>Investor narrative, model and data room for hardware rounds</li><li>Recruiting the first engineers, sellers and plant people</li><li>Board and investor cadence that does not eat the founder's week</li><li>Exit readiness: what an acquirer like <a href="https://www.middleby.com" target="_blank" rel="noopener">Middleby</a> actually diligences</li></ul>
-        <div class="proof"><span>Proof</span>Raised close to $5M, sold to NASDAQ: MIDD, ran the division post-close.</div>
+        <span class="seat">Fractional COO / Chief of Staff</span><h3>The round won’t come together.</h3>
+        <ul><li>Investor narrative, model and data room for hardware rounds</li><li>Recruiting the first engineers, sellers and plant people</li><li>Exit readiness: what an acquirer actually diligences</li></ul>
+        <div class="proof"><span>Proof</span><b class="who">Shawn:</b> raised close to $5M, sold Lab2Fab to <a href="https://www.middleby.com" target="_blank" rel="noopener">Middleby</a> and ran the division after close. <b class="who">Scott:</b> led Evo’s sale to Middleby, after three straight years among Oregon’s 100 fastest-growing private companies. Earlier, drove growth at Delsey, the French luggage maker.</div>
       </article>
       <article class="product svc">
-        <span class="seat">Advisor / Board</span><h3>A founder in your corner</h3>
-        <ul><li>Monthly operating reviews with someone who has sat in your chair</li><li>Introductions across food tech, robotics, AI, semis and Japanese industry</li><li>Second opinion before the big hire, the big PO or the term sheet</li><li>Available for equity on the right early-stage team</li></ul>
-        <div class="proof"><span>Proof</span>Investor and advisor through <a href="https://www.santaclaraventures.com" target="_blank" rel="noopener">Santa Clara Ventures</a>, the JECA Fund and <a href="https://www.plugandplaytechcenter.com" target="_blank" rel="noopener">Plug and Play</a>.</div>
+        <span class="seat">Fractional CMO / Market Entry</span><h3>The launch won’t land.</h3>
+        <ul><li>U.S. entry for Japanese companies: distributor, channel and team</li><li>Line extensions and launches for CPG brands</li><li>Brand built toward the exit</li></ul>
+        <div class="proof"><span>Proof</span>Scott Heim: Evo, sold to Middleby. Huggies and Ziploc, including Ziploc in Japan.</div>
+      </article>
+      <article class="product svc">
+        <span class="seat">Chief Mindset Officer</span><h3>The team is cracking under pressure.</h3>
+        <ul><li>Founder and leadership performance when the stakes are highest</li><li>Resets after a lost deal, a failed launch or a hard round</li><li>A team that stays present and focused through hypergrowth</li></ul>
+        <div class="proof"><span>Proof</span>Graham Betchart: 20+ years coaching NBA players, UConn men’s basketball, Olympians and the U.S. Navy. Author of Play Present.</div>
+      </article>
+      <article class="product svc">
+        <span class="seat">Fractional IP Counsel / Negotiations</span><h3>The IP won’t hold up.</h3>
+        <ul><li>A patent portfolio built to survive diligence and add to the exit</li><li>Trade secrets, licensing and the contracts that protect them</li><li>The hard negotiations, and disputes handled before they turn into lawsuits</li></ul>
+        <div class="proof"><span>Proof</span>Joshua Van Hoven, founding partner of <a href="https://vhiplaw.com" target="_blank" rel="noopener">VHIP</a>: patents, trade secrets and antitrust from strategy through federal court, the PTAB and the ITC. Built the portfolio Lab2Fab carried into its acquisition.</div>
       </article>
     </div>
-    <div class="ways" aria-label="How we work">
-      <div><b>Fractional seat</b><p>Monthly retainer, one to three days a week, a title on the org chart and the accountability that goes with it.</p></div>
-      <div><b>Fixed scope</b><p>A defined deliverable with a start and an end: a GTM build, a DFM review, a pilot-to-production plan, a data room.</p></div>
-      <div><b>Advisor for equity</b><p>Light-touch, long-term, for early teams we believe in.</p></div>
-      <div><b>Start with a call</b><p>Thirty minutes, no deck. If Brew Grit is not the right fit we will say so and point you to someone who is.</p></div>
+    <p class="aside">Need a second opinion, not a seat? <strong>Advisor and board roles:</strong> a monthly operating review and a sounding board before the big hire, the big PO or the term sheet. Investor and advisor through <a href="https://www.santaclaraventures.com" target="_blank" rel="noopener">Santa Clara Ventures</a>, the JECA Fund and <a href="https://www.plugandplaytechcenter.com" target="_blank" rel="noopener">Plug and Play</a>. <a href="#engage">How engagements work →</a></p>
+  </div>
+</section>
+
+<section id="serve">
+  <div class="wrap">
+    <div class="titleblock">
+      <h2>Who we serve</h2>
+      <div class="rev mono">Six rooms<br><b>One crew that has been in all of them</b></div>
+    </div>
+    <p class="intro">We go where operating experience changes the outcome: a market entry, a management team, a launch, a factory floor.</p>
+    <div class="rooms">
+      <div><span class="seat mono">01 · Japan → U.S. market entry</span><h3>Launching in America</h3><p>Distributor and channel partners, pricing, certification and a U.S. team for Japanese companies, from people who have launched across the Pacific, including Ziploc in Japan.</p></div>
+      <div><span class="seat mono">02 · Private equity</span><h3>Diligence beyond the balance sheet</h3><p>Operators who have sat in the seats evaluate the management team, the plant and the plan, before you close and after.</p></div>
+      <div><span class="seat mono">03 · Mid-tier CPG</span><h3>Line extensions and U.S. launches</h3><p>Brand, packaging and go-to-market from an operator who marketed Huggies and Ziploc.</p></div>
+      <div><span class="seat mono">04 · Food tech</span><h3>From demo to deployed kitchen</h3><p>PizzaBot, FryBot, FizzBot and Cafe X: food robots taken through certification and into national chains.</p></div>
+      <div><span class="seat mono">05 · Physical AI &amp; automation</span><h3>Automation that runs in production</h3><p>Robotics, machine vision and AI-driven automation for factories, labs and kitchens, built and deployed for Apple, Tesla and SpaceX.</p></div>
+      <div><span class="seat mono">06 · Startups</span><h3>Pre-seed to acquisition</h3><p>First customers, prototype to production, each round, the key hires and exit readiness, from operators who have helped five startups reach acquisition and one past $1B in funding.</p></div>
     </div>
   </div>
 </section>
 
-<section id="network">
+<section id="crew">
   <div class="wrap">
     <div class="titleblock">
-      <h2>The Brew Grit network</h2>
-      <div class="rev mono">Partners · Mindset &amp; IP<br><b>Decades in each other's corner</b></div>
+      <h2>The Brew Grit Crew</h2>
+      <div class="rev mono">Operations · Brand · Mindset · IP<br><b>Decades in each other's corner</b></div>
     </div>
-    <p class="intro">No founder needs one executive. They need the right bench. Working with Brew Grit opens the doors to people who have been in Chief Grit Officer, Shawn's corner for most of his life and who clear the same bar he does: <strong>elite at their craft, built the hard way, and generous with it.</strong></p>
+    <p class="intro">No founder needs one executive. They need the right bench. The Brew Grit Crew have been in each other's corner for most of their lives, and every one of them clears the same bar: <strong>elite at their craft, built the hard way, and generous with it.</strong></p>
     <div class="partners">
+      <article class="partner lead">
+        <div class="ph"><img class="face" src="img/shawn-lange.jpg" alt="Shawn M. Lange" data-cap="Shawn M. Lange, Founder and Chief Grit Officer, Brew Grit"><div><div class="who"><a href="https://www.linkedin.com/in/shawn-m-lange-63072411/" target="_blank" rel="noopener">Shawn M. Lange</a></div><div class="role">Founder · Chief Grit Officer</div></div></div>
+        <p>Co-founded Lab2Fab and built robotic work cells for <a href="https://www.apple.com" target="_blank" rel="noopener">Apple</a>, <a href="https://www.tesla.com" target="_blank" rel="noopener">Tesla</a> and <a href="https://www.spacex.com" target="_blank" rel="noopener">SpaceX</a>. Sold it to <a href="https://www.middleby.com" target="_blank" rel="noopener">Middleby</a> and ran it as a division for eight years, taking four products from concept to commercial release. Two engineering degrees from <a href="https://www.kettering.edu" target="_blank" rel="noopener">Kettering</a>, a master’s from <a href="https://www.scu.edu" target="_blank" rel="noopener">Santa Clara</a>, more than three years with Mitsubishi Electric in Nagoya, seven granted U.S. patents.</p>
+        <p><strong>With Brew Grit:</strong> the revenue, engineering and operations seats. Currently go-to-market lead at <a href="https://www.usehyphen.com" target="_blank" rel="noopener">Hyphen</a>.</p>
+        <div class="tags"><a href="https://www.linkedin.com/in/shawn-m-lange-63072411/" target="_blank" rel="noopener">LinkedIn</a><a href="https://patents.google.com/?inventor=Shawn+Lange&amp;assignee=Lab2Fab" target="_blank" rel="noopener">Google Patents</a></div>
+      </article>
+      <article class="partner">
+        <div class="ph"><img class="face" src="img/scott-heim.jpg" alt="Scott Heim" data-cap="Scott Heim, Chief Evangelist &amp; Go Getter, Brew Grit Crew"><div><div class="who">Scott Heim</div><div class="role">Chief Evangelist &amp; Go Getter</div></div></div>
+        <p>A consumer-brand builder turned operator. At Delsey, the French luggage maker, Scott helped bring one of the first roller bags to market. At Kimberly-Clark and Ziploc he launched the original resealable Huggies diaper, a world first with its refastenable tape, and the color-coded Ziploc zipper, and took Ziploc into Japan, where the launch stalled until the right distributor, Lion Corporation, came on board.</p>
+        <p>He then joined <a href="https://evoamerica.com" target="_blank" rel="noopener">Evo</a> in 2012 and became its President, growing it into one of Oregon’s 100 fastest-growing private companies three years running and leading its sale to <a href="https://www.middleby.com" target="_blank" rel="noopener">Middleby</a>. At Middleby he ran Evo and Middleby Ventless Solutions, putting hood-free cooking stations in stadiums, arenas and campuses.</p>
+        <details class="more"><summary>What Scott learned launching in Japan</summary><p>Japanese buyers rarely say no out loud, so a launch can fail quietly. The fix is local: a distributor and partners who read the room and bring the bad news back while it can still be fixed. The same rule holds for Japanese companies entering the U.S.</p></details>
+        <p><strong>With Brew Grit:</strong> brand, launches and market entry as fractional CMO, operations and exits as fractional COO, and U.S. entry for Japanese companies.</p>
+        <div class="tags"><span>Delsey</span><span>Huggies</span><span>Ziploc</span><span>Evo</span><span>Middleby</span></div>
+      </article>
       <article class="partner">
         <div class="ph"><img class="face" src="img/partner-graham-betchart.jpg" alt="Graham Betchart (photo: grahambetchart.com)"><div><div class="who"><a href="https://www.linkedin.com/in/grahambetchart/" target="_blank" rel="noopener">Graham Betchart</a>, MA</div><div class="role">Chief Mindset Officer · <a href="https://www.grahamtheguide.com" target="_blank" rel="noopener">Graham the Guide</a></div></div></div>
         <p>Shawn and Graham have been friends since elementary school in The City and graduated from <a href="https://www.sfusd.edu/school/lowell-high-school" target="_blank" rel="noopener">Lowell</a> together. Today Graham is one of the most sought-after mental skills coaches in sport: more than twenty years training people to perform under pressure, including <strong>NBA stars Aaron Gordon (since he was thirteen), Andrew Wiggins, Karl-Anthony Towns and Ben Simmons</strong>, the <a href="https://www.nba.com/kings" target="_blank" rel="noopener">Sacramento Kings</a>, <a href="https://uconnhuskies.com" target="_blank" rel="noopener">UConn</a> men's basketball, Olympians and the U.S. Navy. He wrote <em>Play Present</em>, has been featured on <a href="https://www.cnbc.com" target="_blank" rel="noopener">CNBC</a> and <a href="https://www.nike.com" target="_blank" rel="noopener">Nike</a>'s TRAINED podcast, and co-founded <a href="https://www.dreamteamnetwork.com" target="_blank" rel="noopener">Dream Team</a>, which moves former athletes into company revenue teams.</p>
-        <p>His own road was not short. Born on a commune in Tennessee and raised by a single mother, he hit a wall in junior college, rebuilt himself with the very tools he now teaches, walked on at <a href="https://www.ucsc.edu" target="_blank" rel="noopener">UC Santa Cruz</a>, and spent six years coaching at <a href="https://www.sfusd.edu/school/mission-high-school" target="_blank" rel="noopener">Mission High</a> in San Francisco before the NBA came calling. Grit, lived and then taught.</p>
+        <details class="more"><summary>More about Graham</summary><p>His own road was not short. Born on a commune in Tennessee and raised by a single mother, he hit a wall in junior college, rebuilt himself with the very tools he now teaches, walked on at <a href="https://www.ucsc.edu" target="_blank" rel="noopener">UC Santa Cruz</a>, and spent six years coaching at <a href="https://www.sfusd.edu/school/mission-high-school" target="_blank" rel="noopener">Mission High</a> in San Francisco before the NBA came calling. Grit, lived and then taught.</p></details>
         <div class="q">Palms down. Next play.<span>Graham Betchart</span></div>
         <p><strong>With Brew Grit:</strong> mindset training for founders and their teams, from a single Reset session to a six-month engagement with Graham as fractional Chief Mindset Officer. A Chief Grit Officer and a Chief Mindset Officer, in the same corner.</p>
         <img class="logo" src="img/partner-gtg-logo.png" alt="Graham the Guide" style="height:34px;margin-top:4px"><div class="tags"><a href="https://www.grahamtheguide.com" target="_blank" rel="noopener">grahamtheguide.com</a><a href="https://www.grahambetchart.com" target="_blank" rel="noopener">grahambetchart.com</a><a href="https://www.instagram.com/grahamtheguide/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/grahambetchart/" target="_blank" rel="noopener">LinkedIn</a></div>
@@ -385,7 +540,7 @@ footer{padding:28px 0 40px}
       <article class="partner">
         <div class="ph"><img class="face" src="img/partner-josh-van-hoven.jpg" alt="Joshua Van Hoven"><div><div class="who"><a href="https://www.linkedin.com/in/joshua-van-hoven-366b0914/" target="_blank" rel="noopener">Joshua Van Hoven</a></div><div class="role">Founding Partner · <a href="https://vhiplaw.com" target="_blank" rel="noopener">VHIP</a> (Van Hoven PC)</div></div></div>
         <p>Shawn and Josh met at <a href="https://www.kettering.edu" target="_blank" rel="noopener">Kettering</a>, where both took on the mechanical-plus-electrical dual degree that students called "the dual suicide." Josh went on to the <a href="https://law.utexas.edu" target="_blank" rel="noopener">University of Texas School of Law</a> and built <a href="https://vhiplaw.com" target="_blank" rel="noopener">VHIP</a>, a boutique intellectual-property firm for inventors and technology companies: <strong>patents, trade secrets and antitrust</strong>, from portfolio strategy through trial in federal court, the PTAB and the ITC. More than twenty years as an attorney on top of thirty as an engineer, with a practice built around asymmetric fights, where a growing company faces a larger competitor or a patent troll and has to out-think rather than out-spend.</p>
-        <p>His technical range runs through robotics, autonomous systems, semiconductors, medical devices, neural networks and industrial IoT, which is why he does not need an expert to translate the invention. Recognized by <a href="https://profiles.superlawyers.com/california/san-ramon/lawyer/joshua-van-hoven/5f291669-a0cd-472e-bb68-7eeef426d241.html" target="_blank" rel="noopener">Super Lawyers</a> and in the <a href="https://chambers.com/law-firm/vanhovenpc-usa-spotlight-120:23589673" target="_blank" rel="noopener">Chambers Spotlight</a>. Offices in the Bay Area, Chicago and Michigan.</p>
+        <details class="more"><summary>More about Josh</summary><p>His technical range runs through robotics, autonomous systems, semiconductors, medical devices, neural networks and industrial IoT, which is why he does not need an expert to translate the invention. Recognized by <a href="https://profiles.superlawyers.com/california/san-ramon/lawyer/joshua-van-hoven/5f291669-a0cd-472e-bb68-7eeef426d241.html" target="_blank" rel="noopener">Super Lawyers</a> and in the <a href="https://chambers.com/law-firm/vanhovenpc-usa-spotlight-120:23589673" target="_blank" rel="noopener">Chambers Spotlight</a>. Offices in the Bay Area, Chicago and Michigan.</p></details>
         <div class="q">The best lawyer I have ever worked with.<span>Shawn Lange, on the contracts and the patents behind Lab2Fab</span></div>
         <p><strong>With Brew Grit:</strong> the IP strategy and the hard negotiations. Josh helped Shawn through the difficult contracts and was central to developing and protecting the patent portfolio that Lab2Fab carried into its acquisition.</p>
         <img class="logo" src="img/partner-vhip-logo.png" alt="VHIP" style="height:34px;margin-top:4px"><div class="tags"><a href="https://vhiplaw.com" target="_blank" rel="noopener">vhiplaw.com</a><a href="https://www.linkedin.com/in/joshua-van-hoven-366b0914/" target="_blank" rel="noopener">LinkedIn</a></div>
@@ -394,111 +549,37 @@ footer{padding:28px 0 40px}
   </div>
 </section>
 
-<section id="work">
+<section id="hyphen">
   <div class="wrap">
     <div class="titleblock">
-      <h2>Case studies: the Lab2Fab years</h2>
-      <div class="rev mono">Lab2Fab · 2011 – 2017 · Fremont, California<br><b>Founded and led by the CGO</b></div>
+      <h2>Current engagements</h2>
+      <div class="rev mono">In the seat now · 2026<br><b>Go-to-market lead &amp; strategic advisor</b></div>
     </div>
-    <p class="intro">Before Brew Grit there was Lab2Fab, the robot integrator Shawn co-founded to take hardware out of the lab and onto the production floor: custom tooling, robotic work cells and full line integration for companies that needed to move at Silicon Valley speed. <strong>Aerospace, automotive, semiconductor, solar, pharma and food.</strong> This is the body of work behind the advice. Click any photo to enlarge.</p>
-
-    <div class="cells">
-      <article class="cell">
-        <figure><img src="img/suny-wafer-handler.jpg" alt="L2F's first shipped system: thin-film wafer handler for SUNY, badged and ready in the Fremont lot" data-cap="L2F's first shipped system: thin-film wafer handler for SUNY, badged and ready in the Fremont lot"><div class="thumbs"><button type="button" aria-current="true" data-src="img/suny-wafer-handler.jpg" data-cap="L2F's first shipped system: thin-film wafer handler for SUNY, badged and ready in the Fremont lot"><img src="img/suny-wafer-handler.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/suny-wafer-handler-pair.jpg" data-cap="Both SUNY wafer-handling units before crating"><img src="img/suny-wafer-handler-pair.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/suny-wafer-handler-window.jpg" data-cap="SUNY wafer handler, load-port window"><img src="img/suny-wafer-handler-window.jpg" alt="" loading="lazy"></button></div></figure>
-        <header><h3><a href="https://www.suny.edu" target="_blank" rel="noopener">SUNY</a></h3><span class="num">L2F-000</span></header>
-        <span class="type">Thin-film wafer handling · Semiconductor research</span>
-        <p>Lab2Fab's first shipped project: a thin-film wafer handling system built for the <a href="https://www.suny.edu" target="_blank" rel="noopener">State University of New York</a>, designed, built and crated in the Fremont shop.</p>
-        <div class="result"><b>Project #1.</b> The one that proved we could do it.</div>
+    <div class="products engagements">
+      <article class="product">
+        <span class="yr">Robotic makelines · Series A</span>
+        <h3><a href="https://www.usehyphen.com" target="_blank" rel="noopener">Hyphen</a></h3>
+        <p>Hyphen builds the automated makeline: a robotic line under the counter that portions every bowl by weight while the team works on top.</p>
+        <p class="role"><b>Brew Grit Impact:</b> SVP, go-to-market. Enterprise sales to restaurant, grocery and contract-foodservice operators, and the GTM system built from zero: enrichment, CRM, quoting and forecasting.</p>
       </article>
-
-      <article class="cell">
-        <figure><img src="img/apple-gantry-cell.jpg" alt="Prototype iPad mini test cell taking shape in the L2F shop" data-cap="Prototype iPad mini test cell taking shape in the L2F shop"><div class="thumbs"><button type="button" aria-current="true" data-src="img/apple-gantry-cell.jpg" data-cap="Prototype iPad mini test cell taking shape in the L2F shop"><img src="img/apple-gantry-cell.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/apple-robot-dev.jpg" data-cap="Mitsubishi MELFA arm on its development cart, early in the iPad mini program"><img src="img/apple-robot-dev.jpg" alt="" loading="lazy"></button></div></figure>
-        <header><h3><a href="https://www.apple.com" target="_blank" rel="noopener">Apple</a></h3><span class="num">L2F-001</span></header>
-        <span class="type">Test and measurement, final QC · Consumer electronics</span>
-        <p>Final test-and-measurement cells for iPad mini: the last QC station before a unit ships. The handling could not leave a scratch, the cells ran on a live line beside human operators, and the vision had to ignore whatever else came down the belt, gum wrappers included, and react only to iPads. Mechanical design by co-founder <a href="https://www.linkedin.com/in/derek-pietz-7915062/">Derek Pietz</a>; most of the controls by Shawn. Also built an automated micro-LED work cell for <a href="https://en.wikipedia.org/wiki/LuxVue_Technology" target="_blank" rel="noopener">LuxVue</a>, the display startup <a href="https://www.apple.com" target="_blank" rel="noopener">Apple</a> later acquired.</p>
-        <div class="result"><b>80 robots</b> commissioned in a single plant, inspecting iPads next to people.</div>
+      <article class="product">
+        <span class="yr">Robotic food kiosks</span>
+        <h3>Blendid</h3>
+        <p>Blendid builds autonomous robotic food kiosks, starting with fresh, made-to-order smoothies on campuses, in hospitals and at travel stops, including Jamba by Blendid.</p>
+        <p class="role"><b>Brew Grit Impact:</b> growth. Finding and signing new host locations for Blendid’s next-generation M2 kiosk, plus strategic introductions.</p>
       </article>
-
-      <article class="cell">
-        <figure><img src="img/tesla-ready-to-ship.jpg" alt="Pre-release Model S body in the L2F shop, tagged by Tesla, with the etching robot behind it" data-cap="Pre-release Model S body in the L2F shop, tagged by Tesla, with the etching robot behind it"><div class="thumbs"><button type="button" aria-current="true" data-src="img/tesla-ready-to-ship.jpg" data-cap="Pre-release Model S body in the L2F shop, tagged by Tesla, with the etching robot behind it"><img src="img/tesla-ready-to-ship.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-door-cell.jpg" data-cap="The VIN-etching robot: Comau arm with vision head and laser over a Model S body"><img src="img/tesla-door-cell.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-model-s-frame.jpg" data-cap="Pre-release Tesla Model S body-in-white at the L2F shop during cell development"><img src="img/tesla-model-s-frame.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-design-review.jpg" data-cap="Design review at L2F: Gbolabo Odunaiya (left, now an executive at Lucid) and Wayne Richter (center, Tesla's engineering manager on the VIN-etching cell, now at Lam Research)"><img src="img/tesla-design-review.jpg" alt="" loading="lazy"></button></div></figure>
-        <header><h3><a href="https://www.tesla.com" target="_blank" rel="noopener">Tesla</a></h3><span class="num">L2F-002</span></header>
-        <span class="type">Collaborative VIN-etching cell · Automotive</span>
-        <p>Fence-less collaborative work cell that etches the VIN into every Model S and Model X body on the Fremont line, using laser area scanners and machine intelligence so people and robots share the floor. Developed on a pre-release Model S body in our shop.</p>
-        <div class="result"><b>First cobot cell</b> at <a href="https://www.tesla.com" target="_blank" rel="noopener">Tesla</a>; every Model S and X since carries a VIN it etched.</div>
+      <article class="product">
+        <span class="yr">Precision nutrition</span>
+        <h3>SUMMITS</h3>
+        <p>SUMMITS turns a wearable, a macro tracker or a dietitian’s plan into meals that hit a person’s exact targets, and partners with Hyphen to make them on an automated makeline.</p>
+        <p class="role"><b>Brew Grit Impact:</b> strategic advisor, institutional partnerships. First deployments with universities, group foodservice operators and other institutions, and the procurement path to get there.</p>
       </article>
-
-      <article class="cell">
-        <figure><img src="img/tesla-installed.jpg" alt="The four-robot power-module assembly cell on the Tesla Fremont line, right after install" data-cap="The four-robot power-module assembly cell on the Tesla Fremont line, right after install"><div class="thumbs"><button type="button" aria-current="true" data-src="img/tesla-installed.jpg" data-cap="The four-robot power-module assembly cell on the Tesla Fremont line, right after install"><img src="img/tesla-installed.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-gullwing-cabinet.jpg" data-cap="Gull-wing doors open and the controls cabinet exposed during final build of the power-module cell; Tesla-badged racks waiting behind"><img src="img/tesla-gullwing-cabinet.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-cell-interior.jpg" data-cap="Inside the power-module cell: four FANUC LR Mate arms around a central turntable"><img src="img/tesla-cell-interior.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-russell-williams.jpg" data-cap="Russell Williams at work on the power-module cell"><img src="img/tesla-russell-williams.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-hmi-four-robot.jpg" data-cap="HMI for the power-module cell: live plant-layout view with zone status, cycle times and production counts"><img src="img/tesla-hmi-four-robot.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-badge.jpg" data-cap="Tesla-badged enclosure top on the power-module cell"><img src="img/tesla-badge.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-mes-loggers.jpg" data-cap="Batch-building MES data loggers for the Tesla plant floor: each one aggregates machine data for the MES and shows real-time trends and alarms on its touchscreen"><img src="img/tesla-mes-loggers.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-mes-install.jpg" data-cap="Installing an MES data-acquisition unit on the Tesla plant floor"><img src="img/tesla-mes-install.jpg" alt="" loading="lazy"></button></div></figure>
-        <header><h3><a href="https://www.tesla.com" target="_blank" rel="noopener">Tesla</a></h3><span class="num">L2F-002B</span></header>
-        <span class="type">Power-module assembly cell, MES · Automotive</span>
-        <p><a href="https://www.tesla.com" target="_blank" rel="noopener">Tesla</a>-badged power-module assembly cell with four <a href="https://www.fanucamerica.com" target="_blank" rel="noopener">FANUC</a> LR Mate robots around a central turntable, gull-wing access doors, a custom controls cabinet and a live plant-layout HMI, installed on the Fremont line. Separately, a batch of plant-floor MES data loggers that feed machine data to Tesla's manufacturing execution system and show real-time trends and alarms at the machine.</p>
-        <div class="result"><b>Four robots, one cell</b>, plus machine-side visibility for the whole line.</div>
+      <article class="product">
+        <span class="yr">Fintech</span>
+        <h3>Confidence Systems</h3>
+        <p>Confidence Systems is led by founder and CEO Leo Rocco, who built mobile-payments pioneer GoPago and later ran product development at First Data.</p>
+        <p class="role"><b>Brew Grit Impact:</b> strategic advisor. Closing revenue deals with banks, credit unions, fintechs and consumer brands, plus go-to-market strategy and the talent to scale.</p>
       </article>
-
-      <article class="cell">
-        <figure><img src="img/spacex-shipping.jpg" alt="SpaceX thruster-body welding cell being loaded onto the truck at L2F" data-cap="SpaceX thruster-body welding cell being loaded onto the truck at L2F"><div class="thumbs"><button type="button" aria-current="true" data-src="img/spacex-shipping.jpg" data-cap="SpaceX thruster-body welding cell being loaded onto the truck at L2F"><img src="img/spacex-shipping.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/spacex-cell.jpg" data-cap="The robotic tack-welding cell with its thruster-body fixture, ready to ship"><img src="img/spacex-cell.jpg" alt="" loading="lazy"></button></div></figure>
-        <header><h3><a href="https://www.spacex.com" target="_blank" rel="noopener">SpaceX</a></h3><span class="num">L2F-003</span></header>
-        <span class="type">Robotic tack-welding cell · Aerospace</span>
-        <p><a href="https://www.spacex.com" target="_blank" rel="noopener">SpaceX</a> came to us with a 1993 NASA Marshall whitepaper, <a href="https://ntrs.nasa.gov/citations/19930000698" target="_blank" rel="noopener">Automated Welding System</a>, and asked if we could turn it into a production cell for tack welding rocket thruster bodies. At the time a technician spent more than 24 hours and multiple shifts on each one, by hand. <a href="https://www.linkedin.com/in/daniel-t-hudson/" target="_blank" rel="noopener">Daniel Hudson</a> led the engineering. We built a one-touch cell: load the thruster body, download the CAD, press start, and ten hours later a fully welded thruster body comes out. One seven-figure robotic system versus technicians at $85 an hour, around the clock. <a href="https://www.linkedin.com/in/madison-m-whitt/" target="_blank" rel="noopener">Madison Whitt</a>, the SpaceX engineer who championed the project, was promoted right after it shipped.</p>
-        <div class="result"><b>24+ hours of hand welding became a 10-hour one-touch process.</b> Reportedly Elon's favorite system on the floor; SpaceX came back to buy more after the <a href="https://www.middleby.com" target="_blank" rel="noopener">Middleby</a> sale.</div>
-      </article>
-
-      <article class="cell">
-        <figure><img src="img/zume-abb-pizza.jpg" alt="ABB robot placing a pizza on the oven conveyor at Zume" data-cap="ABB robot placing a pizza on the oven conveyor at Zume"><div class="thumbs"><button type="button" aria-current="true" data-src="img/zume-abb-pizza.jpg" data-cap="ABB robot placing a pizza on the oven conveyor at Zume"><img src="img/zume-abb-pizza.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/zume-oven-load.jpg" data-cap="ABB robot lifting an assembled pizza off the makeline and loading it into the Italian stone conveyor oven"><img src="img/zume-oven-load.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/zume-sauce-robot.jpg" data-cap="The ABB FlexPicker sauce-spreading cell for Zume Pizza in build at L2F; CEO Alex Garden specified the ABB delta robot"><img src="img/zume-sauce-robot.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/zume-sauce.jpg" data-cap="Sauce dispensing head over dough on the Zume line"><img src="img/zume-sauce.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/zume-cell.jpg" data-cap="Zume-branded L2F stainless cell"><img src="img/zume-cell.jpg" alt="" loading="lazy"></button></div></figure>
-        <header><h3>Zume Pizza</h3><span class="num">L2F-004</span></header>
-        <span class="type">Robotic production line · Food</span>
-        <p>Robotic pizza production line for the venture-backed delivery concept, developed with CVM Inc. and deployed in roughly three months: a delta robot spreads sauce on the makeline, and a six-axis arm lifts each assembled pizza off the line and loads it into an Italian stone conveyor oven.</p>
-        <div class="result">Proved out the playbook that became <b>PizzaBot</b>.</div>
-      </article>
-
-      <article class="cell">
-        <figure><img src="img/cafex-production-wood.jpg" alt="The production Cafe X robotic coffee bar as it looks today: wood paneling, glass gull-wing canopy, robot arm at center (photo: Cafe X)" data-cap="The production Cafe X robotic coffee bar as it looks today: wood paneling, glass gull-wing canopy, robot arm at center (photo: Cafe X)"><div class="thumbs"><button type="button" aria-current="true" data-src="img/cafex-production-wood.jpg" data-cap="The production Cafe X robotic coffee bar as it looks today: wood paneling, glass gull-wing canopy, robot arm at center (photo: Cafe X)"><img src="img/cafex-production-wood.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cafex-gullwing-open.jpg" data-cap="Gull-wing service doors open on a Cafe X bar, here at the Museum of the Future in Dubai (photo: Cafe X)"><img src="img/cafex-gullwing-open.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cafex-production-front.jpg" data-cap="Cafe X bar, front view (photo: Cafe X)"><img src="img/cafex-production-front.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cafex-kiosk.jpg" data-cap="Where it started: the Cafe X prototype under overhaul at L2F, 2016"><img src="img/cafex-kiosk.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cafex-kiosk-alt.jpg" data-cap="The overhauled Cafe X unit on the L2F floor before NSF certification"><img src="img/cafex-kiosk-alt.jpg" alt="" loading="lazy"></button></div></figure>
-        <header><h3><a href="https://www.cafexapp.com" target="_blank" rel="noopener">Cafe X</a></h3><span class="num">L2F-005</span></header>
-        <span class="type">Robotic kiosk · Food &amp; beverage</span>
-        <p><a href="https://www.cafexapp.com" target="_blank" rel="noopener">Cafe X</a> handed us a working prototype of their robotic barista. We re-engineered it as a production machine, carried it through NSF certification, and deployed the first units at the Metreon in San Francisco and then SFO, working with <a href="https://ammunitiongroup.com" target="_blank" rel="noopener">Ammunition</a>, the San Francisco industrial design firm, to hold consumer-electronics finish standards on industrial equipment.</p>
-        <div class="result"><b>Prototype to NSF-certified product</b>, live at the Metreon and SFO. Cafe X bars now run in airports and venues worldwide.</div>
-      </article>
-
-      <article class="cell">
-        <figure><img src="img/amat-wafer-tool.jpg" alt="Automated wafer prober built for Applied Materials" data-cap="Automated wafer prober built for Applied Materials: pneumatic nozzle head over the wafer stage"><div class="thumbs"><button type="button" aria-current="true" data-src="img/amat-wafer-tool.jpg" data-cap="Automated wafer prober built for Applied Materials: pneumatic nozzle head over the wafer stage"><img src="img/amat-wafer-tool.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/amat-wafer-detail.jpg" data-cap="Wafer stage detail on the Applied Materials prober"><img src="img/amat-wafer-detail.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/amat-controls-cabinet.jpg" data-cap="Custom controls cabinet on the Applied Materials prober"><img src="img/amat-controls-cabinet.jpg" alt="" loading="lazy"></button></div></figure>
-        <header><h3><a href="https://www.appliedmaterials.com" target="_blank" rel="noopener">Applied Materials</a></h3><span class="num">L2F-009</span></header>
-        <span class="type">Automated wafer prober, pneumatic die test · Semiconductor equipment</span>
-        <p>Automated wafer prober for <a href="https://www.appliedmaterials.com" target="_blank" rel="noopener">Applied Materials</a> that tests pressure-sensor dies with air instead of needles. A high-precision pneumatic nozzle is positioned micrometers above each individual die and delivers controlled bursts of air to stimulate, calibrate and screen the sensor's mechanical diaphragm for defects, die by die across the wafer, from frame and enclosure to the custom controls cabinet and HMI.</p>
-        <div class="result"><b>Every die screened before dicing and packaging</b>, so defective sensors never make it into a finished part.</div>
-      </article>
-
-      <article class="cell">
-        <figure><img src="img/kittyhawk-daniel-eoat.jpg" alt="Daniel Hudson with the Litz-wire end-effector, the hardest part of the Zee.Aero coil winder" data-cap="Daniel Hudson with the Litz-wire end-effector, the hardest part of the Zee.Aero coil winder"><div class="thumbs"><button type="button" aria-current="true" data-src="img/kittyhawk-daniel-eoat.jpg" data-cap="Daniel Hudson with the Litz-wire end-effector, the hardest part of the Zee.Aero coil winder"><img src="img/kittyhawk-daniel-eoat.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/kittyhawk-coil-winder.jpg" data-cap="Coil-winding cell for Zee.Aero / Kitty Hawk with ABB robot and Litz wire spool"><img src="img/kittyhawk-coil-winder.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/kittyhawk-eoat.jpg" data-cap="Daniel Hudson iterating on the coil-winding end-effector"><img src="img/kittyhawk-eoat.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/kittyhawk-eoat-poster.jpg" data-cap="The end-effector in operation: spool-fed Litz wire laid by the MELFA arm (video, 48 s)" data-video="img/kittyhawk-eoat.mp4"><img src="img/kittyhawk-eoat-poster.jpg" alt="" loading="lazy"></button></div></figure>
-        <header><h3><a href="https://en.wikipedia.org/wiki/Kitty_Hawk_Corporation" target="_blank" rel="noopener">Kitty Hawk</a></h3><span class="num">L2F-006</span></header>
-        <span class="type">Coil-winding machine · eVTOL aircraft</span>
-        <p>Electric-motor coil winding machine for <a href="https://en.wikipedia.org/wiki/Kitty_Hawk_Corporation" target="_blank" rel="noopener">Zee.Aero</a>, the Larry Page-backed aircraft company that became Kitty Hawk. The system winds motor coils with Litz wire, which does not like to be manipulated by a robot; the end-effector took several iterations and then ran flawlessly.</p>
-        <div class="result">Faster iteration on <b>electric propulsion prototypes</b>.</div>
-      </article>
-
-      <article class="cell">
-        <figure><img src="img/cogenra-vision-head.jpg" alt="Cogenra pick-and-place: Mitsubishi MELFA RH-3FHR SCARA with twin Cognex vision cameras" data-cap="Cogenra pick-and-place: Mitsubishi MELFA RH-3FHR SCARA with twin Cognex vision cameras"><div class="thumbs"><button type="button" aria-current="true" data-src="img/cogenra-vision-head.jpg" data-cap="Cogenra pick-and-place: Mitsubishi MELFA RH-3FHR SCARA with twin Cognex vision cameras"><img src="img/cogenra-vision-head.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cogenra-cell.jpg" data-cap="The Cogenra cell in final build on the L2F floor"><img src="img/cogenra-cell.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cogenra-peter-so.jpg" data-cap="Peter So dialing in cell placement on the Cogenra system"><img src="img/cogenra-peter-so.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cogenra-jos-peter.jpg" data-cap="Jos Goble and Peter So on the Cogenra build, with the desk plant that kept everyone calm. A tough project the three of us pulled off together."><img src="img/cogenra-jos-peter.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cogenra-shawn.jpg" data-cap="Shawn at the bench on the Cogenra project, cell behind"><img src="img/cogenra-shawn.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cogenra-inspection.jpg" data-cap="Red-light vision inspection station on the Cogenra Solar system"><img src="img/cogenra-inspection.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cogenra-whiteboard.jpg" data-cap="The whiteboard: on-the-fly placement correction from two camera fields of view, solving the offset vector between reference and found cell positions"><img src="img/cogenra-whiteboard.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cogenra-running-poster.jpg" data-cap="The Cogenra system running: SCARA placing cells under the red inspection lights (video, 51 s)" data-video="img/cogenra-running.mp4"><img src="img/cogenra-running-poster.jpg" alt="" loading="lazy"></button></div></figure>
-        <header><h3><a href="https://en.wikipedia.org/wiki/Cogenra_Solar" target="_blank" rel="noopener">Cogenra Solar</a></h3><span class="num">L2F-007</span></header>
-        <span class="type">Vision-guided pick-and-place · Solar</span>
-        <p>High-speed, high-accuracy pick-and-place for solar cell production: a <a href="https://us.mitsubishielectric.com/fa/en/products/robots" target="_blank" rel="noopener">Mitsubishi SCARA</a> guided by <a href="https://www.cognex.com" target="_blank" rel="noopener">Cognex</a> vision. We believe it was the fastest and most accurate system of its kind when built, and it was the missing link that let <a href="https://en.wikipedia.org/wiki/Cogenra_Solar" target="_blank" rel="noopener">Cogenra</a> move to mass production. A hard project, delivered by a three-person team: <a href="https://www.linkedin.com/in/jos-goble-1974917/" target="_blank" rel="noopener">Jos Goble</a>, <a href="https://www.linkedin.com/in/petermjso/" target="_blank" rel="noopener">Peter So</a> and Shawn.</p>
-        <div class="result">Cogenra was acquired by <b><a href="https://us.sunpower.com" target="_blank" rel="noopener">SunPower</a></b> shortly after. The second company in Shawn's career bought by SunPower; the first was <a href="https://en.wikipedia.org/wiki/PowerLight" target="_blank" rel="noopener">PowerLight</a>, his largest account at <a href="https://www.mitsubishielectric.com" target="_blank" rel="noopener">Mitsubishi Electric</a>.</div>
-      </article>
-
-      <article class="cell">
-        <figure><img src="img/blommer-preship.jpg" alt="Blommer Chocolate de-mold and palletizing cell on the L2F floor, pre-ship" data-cap="Blommer Chocolate de-mold and palletizing cell on the L2F floor, pre-ship"><div class="thumbs"><button type="button" aria-current="true" data-src="img/blommer-preship.jpg" data-cap="Blommer Chocolate de-mold and palletizing cell on the L2F floor, pre-ship"><img src="img/blommer-preship.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/blommer-kickoff.jpg" data-cap="Blommer project kickoff at L2F, planning the proof-of-concept test stand: Fritz Huizenga, Wayne Richter, Montse Coronel, Peter So, Derek Pietz and Rachel Soukup"><img src="img/blommer-kickoff.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/blommer-cory-bowdach.jpg" data-cap="Cory Bowdach programming the Blommer de-mold and palletizing cell under the blue work lights"><img src="img/blommer-cory-bowdach.jpg" alt="" loading="lazy"></button></div></figure>
-        <header><h3><a href="https://www.blommer.com" target="_blank" rel="noopener">Blommer Chocolate</a></h3><span class="num">L2F-010</span></header>
-        <span class="type">Heavy-lift palletizing robots · Food manufacturing</span>
-        <p><a href="https://www.blommer.com" target="_blank" rel="noopener">Blommer</a>'s first robots ever. The job: lift 10-pound bars of chocolate off a line above head height and set them down at floor level into a one-ton shipping box, all shift long. People physically couldn't keep up, and some were nervous about working next to a robot. We proved it first on an in-house test stand with Blommer's own mold trays, then installed de-mold and palletizing robots with custom end-of-arm tooling on the plant floor.</p>
-        <div class="result">Running for <b>more than a decade</b> with zero issues. The crew that was wary of it now won't give it back.</div>
-      </article>
-
-      <article class="cell">
-        <figure><img src="img/maruchan-03.jpg" alt="Shawn at the laptop during commissioning on the Maruchan line, hairnet and mask on the food floor" data-cap="Shawn at the laptop during commissioning on the Maruchan line, hairnet and mask on the food floor"><div class="thumbs"><button type="button" aria-current="true" data-src="img/maruchan-03.jpg" data-cap="Shawn at the laptop during commissioning on the Maruchan line, hairnet and mask on the food floor"><img src="img/maruchan-03.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/maruchan-01.jpg" data-cap="Bank of Mitsubishi servo amplifiers in the Maruchan control cabinet"><img src="img/maruchan-01.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/maruchan-instant-lunch.jpg" data-cap="Maruchan Instant Lunch, the product the line fills (photo: Maruchan)"><img src="img/maruchan-instant-lunch.jpg" alt="" loading="lazy"></button></div></figure>
-        <header><h3><a href="https://www.maruchan.com" target="_blank" rel="noopener">Maruchan</a></h3><span class="num">L2F-011</span></header>
-        <span class="type">Controls retrofit, ingredient dispensing · Food manufacturing</span>
-        <p>Replaced the antiquated control system on <a href="https://www.maruchan.com" target="_blank" rel="noopener">Maruchan</a>'s spice and ingredient dispensing line, the part that drops the shrimp and seasoning into every cup. Designed, built and tested the new multi-axis servo system offline, then had one four-day Easter weekend to tear out the old system and install ours. If the line wasn't running Monday morning, the penalties ran by the minute.</p>
-        <div class="result">Running on Monday. <b>Zero service calls</b> after install.</div>
-      </article>
-
     </div>
   </div>
 </section>
@@ -507,61 +588,165 @@ footer{padding:28px 0 40px}
   <div class="wrap">
     <div class="titleblock">
       <h2>Products taken to market</h2>
-      <div class="rev mono">Middleby Automation · 2017 – 2025<br><b>Shawn Lange, Division President</b></div>
+      <div class="rev mono">13 products · 6 companies<br><b>Concept to commercial release</b></div>
     </div>
-    <p class="intro">After the acquisition, Lab2Fab became <a href="https://www.middleby.com" target="_blank" rel="noopener">Middleby</a>'s automation arm. Shawn ran it with full P&amp;L and took four products from concept to commercial release, selling into quick-service, fast-casual, concessions and grocery. This is what "idea to revenue" looks like inside a public company. Three of them won the <a href="https://restaurant.org" target="_blank" rel="noopener">National Restaurant Association</a>'s <a href="https://www.nationalrestaurantshow.com/kitchen-innovation-awards">Kitchen Innovations Award</a> three years running. Click a card to watch it run.</p>
-    <div class="products">
+    <p class="intro">Idea to revenue, again and again: robotics at a public company, motion control for a global industrial giant, and consumer brands from the baby aisle to the ballpark. Three of the Middleby products won the <a href="https://restaurant.org" target="_blank" rel="noopener">National Restaurant Association</a>’s <a href="https://www.nationalrestaurantshow.com/kitchen-innovation-awards">Kitchen Innovations Award</a> three years running. Click a video card to watch it run.</p>
+    <div class="products all">
       <article class="product">
         <a class="vid" href="https://www.youtube.com/watch?v=JqK6m4ub9TE" target="_blank" rel="noopener" aria-label="Watch Skyflo Pro on YouTube"><img src="img/yt-skyflo.jpg" alt="Skyflo Pro spout pouring a measured shot" loading="lazy"><span class="play"></span><span class="tag">VIDEO</span></a>
-        <span class="yr">2020</span><h3>Skyflo Pro</h3>
+        <span class="yr">Middleby · 2020</span><h3>Skyflo Pro</h3>
         <p>Connected liquor-pour control and monitoring: a smart spout that measures every pour and reports it, so an operator can see what was poured against what was sold. Inherited at acquisition, rebuilt with IoT hardware and analytics.</p>
         <div class="award">Sold through <a href="https://www.middleby.com" target="_blank" rel="noopener">Middleby</a>'s beverage channel.</div>
       </article>
       <article class="product">
         <a class="vid" href="https://www.youtube.com/watch?v=Umv8HLiHjoA" target="_blank" rel="noopener" aria-label="Watch PizzaBot on YouTube"><img src="img/yt-pizzabot.jpg" alt="PizzaBot applying toppings to a pizza inside its refrigerated enclosure" loading="lazy"><span class="play"></span><span class="tag">VIDEO</span></a>
-        <span class="yr">2020</span><h3>PizzaBot</h3>
+        <span class="yr">Middleby · 2020</span><h3>PizzaBot</h3>
         <p>Enclosed, refrigerated robotic pizza assembly, descended from the Zume line. Sauce, cheese and pepperoni sliced to order in under a minute, portioned the same every time, so the pizzas are consistent and food waste and labor go down.</p>
         <div class="award"><a href="https://www.samsclub.com" target="_blank" rel="noopener">Sam's Club</a> contract in year one. <a href="https://www.middleby.com/ki-winners/">Kitchen Innovations Award, 2024</a>.</div>
       </article>
       <article class="product">
         <a class="vid" href="https://www.youtube.com/watch?v=C8Bl48NPeoc" target="_blank" rel="noopener" aria-label="Watch FryBot on YouTube"><img src="img/yt-frybot.jpg" alt="FryBot robotic arm moving a fry basket" loading="lazy"><span class="play"></span><span class="tag">VIDEO</span></a>
-        <span class="yr">2022</span><h3>FryBot</h3>
+        <span class="yr">Middleby · 2022</span><h3>FryBot</h3>
         <p>Robotic fry station built around a seven-axis collaborative arm that fries two different frozen products at once. Presence sensing lets crew work beside it; the robot handles the 400° oil, the shaking and the timing.</p>
         <div class="award"><a href="https://www.pmq.com/kitchen-innovation-awards-2023/">Kitchen Innovations Award, 2023</a>.</div>
       </article>
       <article class="product">
         <a class="vid still" href="https://newtonbeveragesolutions.com/model/fizzbot/" target="_blank" rel="noopener" aria-label="FizzBot on the Newton Beverage Solutions site"><img src="img/fizzbot-render.jpg" alt="FizzBot automated beverage dispenser: cup magazine, dispense carousel and sealed cups on the turntable (render: Newton Beverage Solutions)" loading="lazy"><span class="tag">NEWTON ↗</span></a>
-        <span class="yr">2024</span><h3>FizzBot</h3>
+        <span class="yr">Middleby · 2024</span><h3>FizzBot</h3>
         <p>Automated multi-beverage dispenser developed with <a href="https://www.yum.com" target="_blank" rel="noopener">Yum! Brands</a>' automation team at RED Innovation Labs: drinks made to the digital order, with a self-cleaning cycle so the crew isn't tearing it down at close. Now sold as a <a href="https://newtonbeveragesolutions.com" target="_blank" rel="noopener">Newton Beverage Solutions</a> product: 28 flavors, up to 450 drinks an hour, sealed cups for delivery.</p>
         <div class="award"><a href="https://www.middleby.com/ki-winners25/">Kitchen Innovations Award, 2025</a>, with Yum! Automation.</div>
       </article>
+      <article class="product"><figure class="pimg light"><img src="img/mitsubishi-mr-j3-safety.jpg" alt="Mitsubishi Electric MR-J3 Safety servo amplifier" data-cap="MR-J3 Safety servo amplifier (image: Mitsubishi Electric product photo)" loading="lazy"></figure><span class="yr">Mitsubishi Electric · 2006–09</span><h3>MR-J3 Safety Servo Amplifier</h3><p>A servo amplifier with safety built in, for machines that have to stop safely around people.</p></article>
+      <article class="product"><figure class="pimg light"><img src="img/mitsubishi-mr-j3-d05.jpg" alt="Mitsubishi Electric MR-J3-D05 safety logic unit beside an MR-J3 servo amplifier" data-cap="MR-J3-D05 safety logic unit, shown with an MR-J3 servo amplifier (image: Mitsubishi Electric product photo)" loading="lazy"></figure><span class="yr">Mitsubishi Electric · 2006–09</span><h3>MR-J3-D05 Safety Logic Unit</h3><p>The safety logic unit that pairs with the servo line to bring machines to a controlled, safe stop.</p></article>
+      <article class="product"><figure class="pimg light"><img src="img/mitsubishi-q170m.jpg" alt="Mitsubishi Electric Q170MCPU stand-alone motion controller" data-cap="Q170MCPU motion controller (image: Mitsubishi Electric)" loading="lazy"></figure><span class="yr">Mitsubishi Electric · 2006–09</span><h3>Q170M Motion Controller</h3><p>Motion controller developed in Nagoya for markets outside Japan.</p></article>
+      <article class="product"><figure class="pimg light"><img src="img/mitsubishi-mr-mq100.jpg" alt="Mitsubishi Electric MR-MQ100 single-axis motion controller" data-cap="MR-MQ100 single-axis motion controller (image: Mitsubishi Electric product photo)" loading="lazy"></figure><span class="yr">Mitsubishi Electric · 2006–09</span><h3>MR-MQ100 Motion Controller</h3><p>Single-axis motion controller that runs without a PLC, released for machine builders in Europe and the Americas.</p></article>
+      <article class="product"><figure class="pimg"><img src="img/delsey-roller-bags.jpg" alt="Travelers wheeling Delsey hard-shell roller suitcases" data-cap="Delsey roller luggage today (image: Delsey Paris)" loading="lazy"></figure><span class="yr">Delsey Paris</span><h3>Roller luggage</h3><p>Helped bring one of the first roller bags to market for the French luggage maker, the start of wheels on every suitcase in the airport.</p></article>
+      <article class="product"><figure class="pimg light"><img src="img/evo-event.jpg" alt="Evo EVent 48E ventless griddle cooking station" data-cap="Evo EVent 48E ventless griddle (photo: Evo America)" loading="lazy"></figure><span class="yr">Evo</span><h3>EVent ventless griddle</h3><p>A high-efficiency electric griddle with its own built-in ventilation, so operators can cook front of house with no overhead hood: stadiums, arenas, campuses, lobbies.</p><div class="award">Kitchen Innovations Award, 2015. Evo acquired by <a href="https://www.middleby.com" target="_blank" rel="noopener">Middleby</a>, 2018.</div></article>
+      <article class="product"><figure class="pimg"><img src="img/evo-affinity.jpg" alt="Steak, peppers and onions cooking on an Evo Affinity circular flattop" data-cap="Evo Affinity circular flattop (photo: Evo America)" loading="lazy"></figure><span class="yr">Evo</span><h3>Affinity &amp; circular flattops</h3><p>Front-of-house presentation cooktops, including Evo’s circular flattop grills built for social, cook-in-front-of-the-guest dining.</p></article>
+      <article class="product"><figure class="pimg"><img src="img/huggies-diapers.jpg" alt="Huggies diapers on a store shelf" data-cap="Huggies diapers today (photo: ParentingPatch, Wikimedia Commons, CC BY-SA 3.0)" loading="lazy"></figure><span class="yr">Kimberly-Clark · Huggies</span><h3>Resealable Huggies diapers</h3><p>The refastenable tape on the original Huggies diapers, a world first: parents could check and re-close a diaper instead of throwing it away.</p></article>
+      <article class="product"><figure class="pimg light"><img src="img/ziploc-bags.jpg" alt="Box of Ziploc freezer bags showing the colored zipper seal" data-cap="Ziploc seal-top bags, today’s box (image: SC Johnson)" loading="lazy"></figure><span class="yr">Ziploc</span><h3>Color-coded Ziploc zipper</h3><p>Color added to the Ziploc zipper, so you can see at a glance that the bag is sealed.</p></article>
     </div>
-    <p class="intro" style="margin-top:22px;font-size:15px">Also shown at NAFEM 2023: <a href="https://www.youtube.com/watch?v=djhWSK4tnpE" target="_blank" rel="noopener">SpiceBot</a>, a robotic seasoning and topping dispenser from the same platform.</p>
   </div>
 </section>
 
-<section id="hyphen">
+<section id="work">
   <div class="wrap">
     <div class="titleblock">
-      <h2>Case study: Hyphen go-to-market</h2>
-      <div class="rev mono">Engagement: go-to-market lead · 2026 – present<br><b>Series A robotics · San Jose, CA</b></div>
+      <h2>Built on the factory floor</h2>
+      <div class="rev mono">Lab2Fab · 2011 – 2017 · Fremont, California<br><b>Founded and led by the CGO</b></div>
     </div>
-    <div class="now">
-      <div>
-        <p class="lede2"><a href="https://www.usehyphen.com" target="_blank" rel="noopener">Hyphen</a> builds the automated makeline: the open line your team works on top, the robotic line underneath that drops the bowl, carries it under each dispenser, portions by weight and lifts it to the counter. The engagement: lead sales to <strong>enterprise restaurant, grocery and contract-foodservice operators</strong>, and build the machine that sells it, so the company owns a repeatable revenue engine rather than one person's Rolodex.</p>
-        <ul>
-          <li><b>Four systems of record, one operator.</b> <a href="https://www.clay.com" target="_blank" rel="noopener">Clay</a> for prospect enrichment, <a href="https://attio.com" target="_blank" rel="noopener">Attio</a> as CRM, Gmail, and <a href="https://www.netsuite.com" target="_blank" rel="noopener">NetSuite</a> for quoting, order acceptance and invoicing. <a href="https://claude.com" target="_blank" rel="noopener">Claude</a> is connected to all four over MCP and reads and writes in each.</li>
-          <li><b>The work runs in stages.</b> Build the target list, work the conversations, keep the pipeline honest, quote it and book it. The same context carries from one stage to the next.</li>
-          <li><b>Pipeline you can trust.</b> Weighted forecasting, daily stage snapshots, and a live two-way dashboard over the CRM so stage, probability and install dates are always current.</li>
-        </ul>
+    <p class="intro">Before Brew Grit there was Lab2Fab, the robot integrator Shawn co-founded to take hardware out of the lab and onto the production floor: custom tooling, robotic work cells and full line integration for companies that needed to move at Silicon Valley speed. <strong>Aerospace, automotive, semiconductor, solar, pharma and food.</strong> This is the body of work behind the advice. Click any photo to enlarge.</p>
+
+    <div class="cells">
+      <article class="cell feat">
+        <figure><img src="img/spacex-shipping.jpg" alt="SpaceX thruster-body welding cell being loaded onto the truck at L2F" data-cap="SpaceX thruster-body welding cell being loaded onto the truck at L2F"><div class="thumbs"><button type="button" aria-current="true" data-src="img/spacex-shipping.jpg" data-cap="SpaceX thruster-body welding cell being loaded onto the truck at L2F"><img src="img/spacex-shipping.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/spacex-cell.jpg" data-cap="The robotic tack-welding cell with its thruster-body fixture, ready to ship"><img src="img/spacex-cell.jpg" alt="" loading="lazy"></button></div></figure>
+        <header><h3><a href="https://www.spacex.com" target="_blank" rel="noopener">SpaceX</a></h3><span class="num">L2F-003</span></header>
+        <div class="big">24 hrs → 10 hrs</div>
+        <span class="type">Robotic tack-welding cell · Aerospace</span>
+        <p><a href="https://www.spacex.com" target="_blank" rel="noopener">SpaceX</a> came to us with a 1993 NASA Marshall whitepaper, <a href="https://ntrs.nasa.gov/citations/19930000698" target="_blank" rel="noopener">Automated Welding System</a>, and asked if we could turn it into a production cell for tack welding rocket thruster bodies. At the time a technician spent more than 24 hours and multiple shifts on each one, by hand. <a href="https://www.linkedin.com/in/daniel-t-hudson/" target="_blank" rel="noopener">Daniel Hudson</a> led the engineering. We built a one-touch cell: load the thruster body, download the CAD, press start, and ten hours later a fully welded thruster body comes out. One seven-figure robotic system versus technicians at $85 an hour, around the clock. <a href="https://www.linkedin.com/in/madison-m-whitt/" target="_blank" rel="noopener">Madison Whitt</a>, the SpaceX engineer who championed the project, was promoted right after it shipped.</p>
+        <div class="result"><b>24+ hours of hand welding became a 10-hour one-touch process.</b> Reportedly Elon's favorite system on the floor; SpaceX came back to buy more after the <a href="https://www.middleby.com" target="_blank" rel="noopener">Middleby</a> sale.</div>
+      </article>
+      <article class="cell feat">
+        <figure><img src="img/tesla-ready-to-ship.jpg" alt="Pre-release Model S body in the L2F shop, tagged by Tesla, with the etching robot behind it" data-cap="Pre-release Model S body in the L2F shop, tagged by Tesla, with the etching robot behind it"><div class="thumbs"><button type="button" aria-current="true" data-src="img/tesla-ready-to-ship.jpg" data-cap="Pre-release Model S body in the L2F shop, tagged by Tesla, with the etching robot behind it"><img src="img/tesla-ready-to-ship.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-door-cell.jpg" data-cap="The VIN-etching robot: Comau arm with vision head and laser over a Model S body"><img src="img/tesla-door-cell.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-model-s-frame.jpg" data-cap="Pre-release Tesla Model S body-in-white at the L2F shop during cell development"><img src="img/tesla-model-s-frame.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-design-review.jpg" data-cap="Design review at L2F: Gbolabo Odunaiya (left, now an executive at Lucid) and Wayne Richter (center, Tesla's engineering manager on the VIN-etching cell, now at Lam Research)"><img src="img/tesla-design-review.jpg" alt="" loading="lazy"></button></div></figure>
+        <header><h3><a href="https://www.tesla.com" target="_blank" rel="noopener">Tesla</a></h3><span class="num">L2F-002</span></header>
+        <div class="big">First cobot cell</div>
+        <span class="type">Collaborative VIN-etching cell · Automotive</span>
+        <p>Fence-less collaborative work cell that etches the VIN into every Model S and Model X body on the Fremont line, using laser area scanners and machine intelligence so people and robots share the floor. Developed on a pre-release Model S body in our shop.</p>
+        <div class="result"><b>First cobot cell</b> at <a href="https://www.tesla.com" target="_blank" rel="noopener">Tesla</a>; every Model S and X since carries a VIN it etched.</div>
+      </article>
+      <article class="cell feat">
+        <figure><img src="img/apple-gantry-cell.jpg" alt="Prototype iPad mini test cell taking shape in the L2F shop" data-cap="Prototype iPad mini test cell taking shape in the L2F shop"><div class="thumbs"><button type="button" aria-current="true" data-src="img/apple-gantry-cell.jpg" data-cap="Prototype iPad mini test cell taking shape in the L2F shop"><img src="img/apple-gantry-cell.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/apple-robot-dev.jpg" data-cap="Mitsubishi MELFA arm on its development cart, early in the iPad mini program"><img src="img/apple-robot-dev.jpg" alt="" loading="lazy"></button></div></figure>
+        <header><h3><a href="https://www.apple.com" target="_blank" rel="noopener">Apple</a></h3><span class="num">L2F-001</span></header>
+        <div class="big">80 robots, one plant</div>
+        <span class="type">Test and measurement, final QC · Consumer electronics</span>
+        <p>Final test-and-measurement cells for iPad mini: the last QC station before a unit ships. The handling could not leave a scratch, the cells ran on a live line beside human operators, and the vision had to ignore whatever else came down the belt, gum wrappers included, and react only to iPads. Mechanical design by co-founder <a href="https://www.linkedin.com/in/derek-pietz-7915062/">Derek Pietz</a>; most of the controls by Shawn. Also built an automated micro-LED work cell for <a href="https://en.wikipedia.org/wiki/LuxVue_Technology" target="_blank" rel="noopener">LuxVue</a>, the display startup <a href="https://www.apple.com" target="_blank" rel="noopener">Apple</a> later acquired.</p>
+        <div class="result"><b>80 robots</b> commissioned in a single plant, inspecting iPads next to people.</div>
+      </article>
+    </div>
+    <details class="allcells">
+      <summary>All 12 projects <span class="mono">See the other nine →</span></summary>
+      <div class="cells">
+      <article class="cell">
+        <figure><img src="img/suny-wafer-handler.jpg" alt="L2F's first shipped system: thin-film wafer handler for SUNY, badged and ready in the Fremont lot" data-cap="L2F's first shipped system: thin-film wafer handler for SUNY, badged and ready in the Fremont lot"><div class="thumbs"><button type="button" aria-current="true" data-src="img/suny-wafer-handler.jpg" data-cap="L2F's first shipped system: thin-film wafer handler for SUNY, badged and ready in the Fremont lot"><img src="img/suny-wafer-handler.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/suny-wafer-handler-pair.jpg" data-cap="Both SUNY wafer-handling units before crating"><img src="img/suny-wafer-handler-pair.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/suny-wafer-handler-window.jpg" data-cap="SUNY wafer handler, load-port window"><img src="img/suny-wafer-handler-window.jpg" alt="" loading="lazy"></button></div></figure>
+        <header><h3><a href="https://www.suny.edu" target="_blank" rel="noopener">SUNY</a></h3><span class="num">L2F-000</span></header>
+        <span class="type">Thin-film wafer handling · Semiconductor research</span>
+        <p>Lab2Fab's first shipped project: a thin-film wafer handling system built for the <a href="https://www.suny.edu" target="_blank" rel="noopener">State University of New York</a>, designed, built and crated in the Fremont shop.</p>
+        <div class="result"><b>Project #1.</b> The one that proved we could do it.</div>
+      </article>
+      <article class="cell">
+        <figure><img src="img/tesla-installed.jpg" alt="The four-robot power-module assembly cell on the Tesla Fremont line, right after install" data-cap="The four-robot power-module assembly cell on the Tesla Fremont line, right after install"><div class="thumbs"><button type="button" aria-current="true" data-src="img/tesla-installed.jpg" data-cap="The four-robot power-module assembly cell on the Tesla Fremont line, right after install"><img src="img/tesla-installed.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-gullwing-cabinet.jpg" data-cap="Gull-wing doors open and the controls cabinet exposed during final build of the power-module cell; Tesla-badged racks waiting behind"><img src="img/tesla-gullwing-cabinet.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-cell-interior.jpg" data-cap="Inside the power-module cell: four FANUC LR Mate arms around a central turntable"><img src="img/tesla-cell-interior.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-russell-williams.jpg" data-cap="Russell Williams at work on the power-module cell"><img src="img/tesla-russell-williams.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-hmi-four-robot.jpg" data-cap="HMI for the power-module cell: live plant-layout view with zone status, cycle times and production counts"><img src="img/tesla-hmi-four-robot.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-badge.jpg" data-cap="Tesla-badged enclosure top on the power-module cell"><img src="img/tesla-badge.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-mes-loggers.jpg" data-cap="Batch-building MES data loggers for the Tesla plant floor: each one aggregates machine data for the MES and shows real-time trends and alarms on its touchscreen"><img src="img/tesla-mes-loggers.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/tesla-mes-install.jpg" data-cap="Installing an MES data-acquisition unit on the Tesla plant floor"><img src="img/tesla-mes-install.jpg" alt="" loading="lazy"></button></div></figure>
+        <header><h3><a href="https://www.tesla.com" target="_blank" rel="noopener">Tesla</a></h3><span class="num">L2F-002B</span></header>
+        <span class="type">Power-module assembly cell, MES · Automotive</span>
+        <p><a href="https://www.tesla.com" target="_blank" rel="noopener">Tesla</a>-badged power-module assembly cell with four <a href="https://www.fanucamerica.com" target="_blank" rel="noopener">FANUC</a> LR Mate robots around a central turntable, gull-wing access doors, a custom controls cabinet and a live plant-layout HMI, installed on the Fremont line. Separately, a batch of plant-floor MES data loggers that feed machine data to Tesla's manufacturing execution system and show real-time trends and alarms at the machine.</p>
+        <div class="result"><b>Four robots, one cell</b>, plus machine-side visibility for the whole line.</div>
+      </article>
+      <article class="cell">
+        <figure><img src="img/zume-abb-pizza.jpg" alt="ABB robot placing a pizza on the oven conveyor at Zume" data-cap="ABB robot placing a pizza on the oven conveyor at Zume"><div class="thumbs"><button type="button" aria-current="true" data-src="img/zume-abb-pizza.jpg" data-cap="ABB robot placing a pizza on the oven conveyor at Zume"><img src="img/zume-abb-pizza.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/zume-oven-load.jpg" data-cap="ABB robot lifting an assembled pizza off the makeline and loading it into the Italian stone conveyor oven"><img src="img/zume-oven-load.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/zume-sauce-robot.jpg" data-cap="The ABB FlexPicker sauce-spreading cell for Zume Pizza in build at L2F; CEO Alex Garden specified the ABB delta robot"><img src="img/zume-sauce-robot.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/zume-sauce.jpg" data-cap="Sauce dispensing head over dough on the Zume line"><img src="img/zume-sauce.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/zume-cell.jpg" data-cap="Zume-branded L2F stainless cell"><img src="img/zume-cell.jpg" alt="" loading="lazy"></button></div></figure>
+        <header><h3>Zume Pizza</h3><span class="num">L2F-004</span></header>
+        <span class="type">Robotic production line · Food</span>
+        <p>Robotic pizza production line for the venture-backed delivery concept, developed with CVM Inc. and deployed in roughly three months: a delta robot spreads sauce on the makeline, and a six-axis arm lifts each assembled pizza off the line and loads it into an Italian stone conveyor oven.</p>
+        <div class="result">Proved out the playbook that became <b>PizzaBot</b>.</div>
+      </article>
+      <article class="cell">
+        <figure><img src="img/cafex-production-wood.jpg" alt="The production Cafe X robotic coffee bar as it looks today: wood paneling, glass gull-wing canopy, robot arm at center (photo: Cafe X)" data-cap="The production Cafe X robotic coffee bar as it looks today: wood paneling, glass gull-wing canopy, robot arm at center (photo: Cafe X)"><div class="thumbs"><button type="button" aria-current="true" data-src="img/cafex-production-wood.jpg" data-cap="The production Cafe X robotic coffee bar as it looks today: wood paneling, glass gull-wing canopy, robot arm at center (photo: Cafe X)"><img src="img/cafex-production-wood.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cafex-gullwing-open.jpg" data-cap="Gull-wing service doors open on a Cafe X bar, here at the Museum of the Future in Dubai (photo: Cafe X)"><img src="img/cafex-gullwing-open.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cafex-production-front.jpg" data-cap="Cafe X bar, front view (photo: Cafe X)"><img src="img/cafex-production-front.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cafex-kiosk.jpg" data-cap="Where it started: the Cafe X prototype under overhaul at L2F, 2016"><img src="img/cafex-kiosk.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cafex-kiosk-alt.jpg" data-cap="The overhauled Cafe X unit on the L2F floor before NSF certification"><img src="img/cafex-kiosk-alt.jpg" alt="" loading="lazy"></button></div></figure>
+        <header><h3><a href="https://www.cafexapp.com" target="_blank" rel="noopener">Cafe X</a></h3><span class="num">L2F-005</span></header>
+        <span class="type">Robotic kiosk · Food &amp; beverage</span>
+        <p><a href="https://www.cafexapp.com" target="_blank" rel="noopener">Cafe X</a> handed us a working prototype of their robotic barista. We re-engineered it as a production machine, carried it through NSF certification, and deployed the first units at the Metreon in San Francisco and then SFO, working with <a href="https://ammunitiongroup.com" target="_blank" rel="noopener">Ammunition</a>, the San Francisco industrial design firm, to hold consumer-electronics finish standards on industrial equipment.</p>
+        <div class="result"><b>Prototype to NSF-certified product</b>, live at the Metreon and SFO. Cafe X bars now run in airports and venues worldwide.</div>
+      </article>
+      <article class="cell">
+        <figure><img src="img/amat-wafer-tool.jpg" alt="Automated wafer prober built for Applied Materials" data-cap="Automated wafer prober built for Applied Materials: pneumatic nozzle head over the wafer stage"><div class="thumbs"><button type="button" aria-current="true" data-src="img/amat-wafer-tool.jpg" data-cap="Automated wafer prober built for Applied Materials: pneumatic nozzle head over the wafer stage"><img src="img/amat-wafer-tool.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/amat-wafer-detail.jpg" data-cap="Wafer stage detail on the Applied Materials prober"><img src="img/amat-wafer-detail.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/amat-controls-cabinet.jpg" data-cap="Custom controls cabinet on the Applied Materials prober"><img src="img/amat-controls-cabinet.jpg" alt="" loading="lazy"></button></div></figure>
+        <header><h3><a href="https://www.appliedmaterials.com" target="_blank" rel="noopener">Applied Materials</a></h3><span class="num">L2F-009</span></header>
+        <span class="type">Automated wafer prober, pneumatic die test · Semiconductor equipment</span>
+        <p>Automated wafer prober for <a href="https://www.appliedmaterials.com" target="_blank" rel="noopener">Applied Materials</a> that tests pressure-sensor dies with air instead of needles. A high-precision pneumatic nozzle is positioned micrometers above each individual die and delivers controlled bursts of air to stimulate, calibrate and screen the sensor's mechanical diaphragm for defects, die by die across the wafer, from frame and enclosure to the custom controls cabinet and HMI.</p>
+        <div class="result"><b>Every die screened before dicing and packaging</b>, so defective sensors never make it into a finished part.</div>
+      </article>
+      <article class="cell">
+        <figure><img src="img/kittyhawk-daniel-eoat.jpg" alt="Daniel Hudson with the Litz-wire end-effector, the hardest part of the Zee.Aero coil winder" data-cap="Daniel Hudson with the Litz-wire end-effector, the hardest part of the Zee.Aero coil winder"><div class="thumbs"><button type="button" aria-current="true" data-src="img/kittyhawk-daniel-eoat.jpg" data-cap="Daniel Hudson with the Litz-wire end-effector, the hardest part of the Zee.Aero coil winder"><img src="img/kittyhawk-daniel-eoat.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/kittyhawk-coil-winder.jpg" data-cap="Coil-winding cell for Zee.Aero / Kitty Hawk with ABB robot and Litz wire spool"><img src="img/kittyhawk-coil-winder.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/kittyhawk-eoat.jpg" data-cap="Daniel Hudson iterating on the coil-winding end-effector"><img src="img/kittyhawk-eoat.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/kittyhawk-eoat-poster.jpg" data-cap="The end-effector in operation: spool-fed Litz wire laid by the MELFA arm (video, 48 s)" data-video="img/kittyhawk-eoat.mp4"><img src="img/kittyhawk-eoat-poster.jpg" alt="" loading="lazy"></button></div></figure>
+        <header><h3><a href="https://en.wikipedia.org/wiki/Kitty_Hawk_Corporation" target="_blank" rel="noopener">Kitty Hawk</a></h3><span class="num">L2F-006</span></header>
+        <span class="type">Coil-winding machine · eVTOL aircraft</span>
+        <p>Electric-motor coil winding machine for <a href="https://en.wikipedia.org/wiki/Kitty_Hawk_Corporation" target="_blank" rel="noopener">Zee.Aero</a>, the Larry Page-backed aircraft company that became Kitty Hawk. The system winds motor coils with Litz wire, which does not like to be manipulated by a robot; the end-effector took several iterations and then ran flawlessly.</p>
+        <div class="result">Faster iteration on <b>electric propulsion prototypes</b>.</div>
+      </article>
+      <article class="cell">
+        <figure><img src="img/cogenra-vision-head.jpg" alt="Cogenra pick-and-place: Mitsubishi MELFA RH-3FHR SCARA with twin Cognex vision cameras" data-cap="Cogenra pick-and-place: Mitsubishi MELFA RH-3FHR SCARA with twin Cognex vision cameras"><div class="thumbs"><button type="button" aria-current="true" data-src="img/cogenra-vision-head.jpg" data-cap="Cogenra pick-and-place: Mitsubishi MELFA RH-3FHR SCARA with twin Cognex vision cameras"><img src="img/cogenra-vision-head.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cogenra-cell.jpg" data-cap="The Cogenra cell in final build on the L2F floor"><img src="img/cogenra-cell.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cogenra-peter-so.jpg" data-cap="Peter So dialing in cell placement on the Cogenra system"><img src="img/cogenra-peter-so.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cogenra-jos-peter.jpg" data-cap="Jos Goble and Peter So on the Cogenra build, with the desk plant that kept everyone calm. A tough project the three of us pulled off together."><img src="img/cogenra-jos-peter.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cogenra-shawn.jpg" data-cap="Shawn at the bench on the Cogenra project, cell behind"><img src="img/cogenra-shawn.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cogenra-inspection.jpg" data-cap="Red-light vision inspection station on the Cogenra Solar system"><img src="img/cogenra-inspection.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cogenra-whiteboard.jpg" data-cap="The whiteboard: on-the-fly placement correction from two camera fields of view, solving the offset vector between reference and found cell positions"><img src="img/cogenra-whiteboard.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/cogenra-running-poster.jpg" data-cap="The Cogenra system running: SCARA placing cells under the red inspection lights (video, 51 s)" data-video="img/cogenra-running.mp4"><img src="img/cogenra-running-poster.jpg" alt="" loading="lazy"></button></div></figure>
+        <header><h3><a href="https://en.wikipedia.org/wiki/Cogenra_Solar" target="_blank" rel="noopener">Cogenra Solar</a></h3><span class="num">L2F-007</span></header>
+        <span class="type">Vision-guided pick-and-place · Solar</span>
+        <p>High-speed, high-accuracy pick-and-place for solar cell production: a <a href="https://us.mitsubishielectric.com/fa/en/products/robots" target="_blank" rel="noopener">Mitsubishi SCARA</a> guided by <a href="https://www.cognex.com" target="_blank" rel="noopener">Cognex</a> vision. We believe it was the fastest and most accurate system of its kind when built, and it was the missing link that let <a href="https://en.wikipedia.org/wiki/Cogenra_Solar" target="_blank" rel="noopener">Cogenra</a> move to mass production. A hard project, delivered by a three-person team: <a href="https://www.linkedin.com/in/jos-goble-1974917/" target="_blank" rel="noopener">Jos Goble</a>, <a href="https://www.linkedin.com/in/petermjso/" target="_blank" rel="noopener">Peter So</a> and Shawn.</p>
+        <div class="result">Cogenra was acquired by <b><a href="https://us.sunpower.com" target="_blank" rel="noopener">SunPower</a></b> shortly after. The second company in Shawn's career bought by SunPower; the first was <a href="https://en.wikipedia.org/wiki/PowerLight" target="_blank" rel="noopener">PowerLight</a>, his largest account at <a href="https://www.mitsubishielectric.com" target="_blank" rel="noopener">Mitsubishi Electric</a>.</div>
+      </article>
+      <article class="cell">
+        <figure><img src="img/blommer-preship.jpg" alt="Blommer Chocolate de-mold and palletizing cell on the L2F floor, pre-ship" data-cap="Blommer Chocolate de-mold and palletizing cell on the L2F floor, pre-ship"><div class="thumbs"><button type="button" aria-current="true" data-src="img/blommer-preship.jpg" data-cap="Blommer Chocolate de-mold and palletizing cell on the L2F floor, pre-ship"><img src="img/blommer-preship.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/blommer-kickoff.jpg" data-cap="Blommer project kickoff at L2F, planning the proof-of-concept test stand: Fritz Huizenga, Wayne Richter, Montse Coronel, Peter So, Derek Pietz and Rachel Soukup"><img src="img/blommer-kickoff.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/blommer-cory-bowdach.jpg" data-cap="Cory Bowdach programming the Blommer de-mold and palletizing cell under the blue work lights"><img src="img/blommer-cory-bowdach.jpg" alt="" loading="lazy"></button></div></figure>
+        <header><h3><a href="https://www.blommer.com" target="_blank" rel="noopener">Blommer Chocolate</a></h3><span class="num">L2F-010</span></header>
+        <span class="type">Heavy-lift palletizing robots · Food manufacturing</span>
+        <p><a href="https://www.blommer.com" target="_blank" rel="noopener">Blommer</a>'s first robots ever. The job: lift 10-pound bars of chocolate off a line above head height and set them down at floor level into a one-ton shipping box, all shift long. People physically couldn't keep up, and some were nervous about working next to a robot. We proved it first on an in-house test stand with Blommer's own mold trays, then installed de-mold and palletizing robots with custom end-of-arm tooling on the plant floor.</p>
+        <div class="result">Running for <b>more than a decade</b> with zero issues. The crew that was wary of it now won't give it back.</div>
+      </article>
+      <article class="cell">
+        <figure><img src="img/maruchan-03.jpg" alt="Shawn at the laptop during commissioning on the Maruchan line, hairnet and mask on the food floor" data-cap="Shawn at the laptop during commissioning on the Maruchan line, hairnet and mask on the food floor"><div class="thumbs"><button type="button" aria-current="true" data-src="img/maruchan-03.jpg" data-cap="Shawn at the laptop during commissioning on the Maruchan line, hairnet and mask on the food floor"><img src="img/maruchan-03.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/maruchan-01.jpg" data-cap="Bank of Mitsubishi servo amplifiers in the Maruchan control cabinet"><img src="img/maruchan-01.jpg" alt="" loading="lazy"></button><button type="button" aria-current="false" data-src="img/maruchan-instant-lunch.jpg" data-cap="Maruchan Instant Lunch, the product the line fills (photo: Maruchan)"><img src="img/maruchan-instant-lunch.jpg" alt="" loading="lazy"></button></div></figure>
+        <header><h3><a href="https://www.maruchan.com" target="_blank" rel="noopener">Maruchan</a></h3><span class="num">L2F-011</span></header>
+        <span class="type">Controls retrofit, ingredient dispensing · Food manufacturing</span>
+        <p>Replaced the antiquated control system on <a href="https://www.maruchan.com" target="_blank" rel="noopener">Maruchan</a>'s spice and ingredient dispensing line, the part that drops the shrimp and seasoning into every cup. Designed, built and tested the new multi-axis servo system offline, then had one four-day Easter weekend to tear out the old system and install ours. If the line wasn't running Monday morning, the penalties ran by the minute.</p>
+        <div class="result">Running on Monday. <b>Zero service calls</b> after install.</div>
+      </article>
       </div>
-      <div class="figs">
-        <figure><img src="img/hyphen-gtm-stack.png" alt="Diagram: Claude in the center connected two-way to Clay, Attio, Gmail and NetSuite" data-cap="Hyphen GTM architecture: four systems of record, one model in the middle"><figcaption>GTM architecture</figcaption></figure>
-        <figure><img src="img/hyphen-gtm-workflow.png" alt="Diagram of four GTM stages: enrichment, follow-ups, pipeline hygiene, quote and order" data-cap="Hyphen GTM workflow: what runs, stage by stage"><figcaption>What runs, stage by stage</figcaption></figure>
-      </div>
+    </details>
+    <div class="band" aria-label="Photos from the Lab2Fab years">
+      <figure class="big"><img src="img/robot-lab.jpg" alt="L2F robot lab with Rethink Baxter, Universal Robots and KUKA iiwa arms" data-cap="The L2F robot lab: Baxter, UR and KUKA iiwa"><figcaption>The lab: Baxter, UR, <a href="https://www.kuka.com" target="_blank" rel="noopener">KUKA</a> iiwa</figcaption></figure>
+      <figure class="big"><video src="img/vernon-davis.mp4" poster="img/vernon-davis-still.jpg" muted loop playsinline preload="none" data-cap="Covering Vernon Davis in the L2F lot. Chris Saito, VP of Sales, at QB."></video><span class="play">PLAY · 0:39</span><figcaption>Covering <a href="https://en.wikipedia.org/wiki/Vernon_Davis" target="_blank" rel="noopener">Vernon Davis</a> in the lot; <a href="https://www.linkedin.com/in/csaito/" target="_blank" rel="noopener">Chris Saito</a> at QB</figcaption></figure>
+      <figure><img src="img/shop-floor.jpg" alt="L2F shop floor with several robot cells under construction" data-cap="L2F shop floor, several cells in build"><figcaption>Fremont shop floor</figcaption></figure>
+      <figure><img src="img/inc500.jpg" alt="Framed Inc. 500 plaque, L2F, 2016, No. 237" data-cap="Inc. 500, 2016: L2F ranked No. 237 overall and No. 2 among U.S. engineering firms, on 1,389% three-year revenue growth"><figcaption>Inc. 500, 2016</figcaption></figure>
+      <figure><img src="img/l2f-logo-panel.jpg" alt="L2F logo cut through a white machine panel" data-cap="L2F logo cut into a machine panel"><figcaption>Cut into every machine</figcaption></figure>
+      <figure class="big"><img src="img/sushi-five-year.jpg" alt="Shawn's daughter and father-in-law making sushi at the L2F five-year anniversary party" data-cap="L2F five-year anniversary: my daughter and my father-in-law on the sushi line"><figcaption>Five-year party: family sushi line</figcaption></figure>
+      <figure class="big"><img src="img/zume-open-house.jpg" alt="Shawn's two daughters at the Zume Pizza open house" data-cap="My daughters at Zume Pizza's first public open house, in front of the line we built"><figcaption>Zume open house, with my daughters</figcaption></figure>
+      <figure><img src="img/holi-chris-saito.jpg" alt="Shawn Lange and Chris Saito covered in color powder at Holi" data-cap="Holi at L2F with Chris Saito, VP of Sales"><figcaption>Holi, with <a href="https://www.linkedin.com/in/csaito/" target="_blank" rel="noopener">Chris Saito</a></figcaption></figure>
+      <figure><img src="img/blommer-chocolate.jpg" alt="Shawn Lange biting a ten-pound slab of Blommer chocolate" data-cap="Quality control on the Blommer project: one of the 10-pound bars the robots handle all day"><figcaption><a href="https://www.blommer.com" target="_blank" rel="noopener">Blommer</a> QC, personally</figcaption></figure>
+      <figure><img src="img/eoat-laser.jpg" alt="Robot end-of-arm tooling with laser line projector lit" data-cap="End-of-arm tooling with laser line, L2F shop"><figcaption>End-of-arm tooling, laser on</figcaption></figure>
     </div>
   </div>
 </section>
+
+
 
 <section id="patents">
   <div class="wrap">
@@ -582,50 +767,17 @@ footer{padding:28px 0 40px}
   </div>
 </section>
 
-<section id="about">
+<section id="engage">
   <div class="wrap">
     <div class="titleblock">
-      <h2>About the Chief Grit Officer</h2>
-      <div class="rev mono">Shawn M. Lange · Founder &amp; CGO, Brew Grit<br><b>San Francisco · Flint · Nagoya · Fremont</b></div>
+      <h2>Three ways to engage</h2>
+      <div class="rev mono">How it works<br><b>Every engagement starts with a call</b></div>
     </div>
-    <div class="story">
-      <div class="grit">
-        <figure class="cgo"><img src="img/shawn-lange.jpg" alt="Shawn M. Lange, Chief Grit Officer of Brew Grit" data-cap="Shawn M. Lange, Founder and Chief Grit Officer, Brew Grit"><figcaption><b>Shawn M. Lange</b>Founder &amp; Chief Grit Officer</figcaption></figure>
-        <p class="pull">Grit is the part of the spec nobody writes down.</p>
-        <p>At Lab2Fab we built the machines that let startups prove they could build at scale, and then celebrated what that proof did for them. Several clients were acquired not long after we shipped: Cogenra by SunPower, LuxVue by Apple. Others used our systems to accelerate the ramp: Cafe X went from one prototype to The Metreon and SFO, Zume from a test kitchen to a fleet and $500M raised, Tesla and SpaceX added capacity on the line. Every one of those projects was a founder betting the next round on a machine working the first time, and every one of them was earned by a team that kept showing up even when the challenge was high. That is the world Brew Grit comes from, and why the title on my card is Chief Grit Officer.</p>
-        <p>I was born and raised in San Francisco and went to <a href="https://www.sfusd.edu/school/lowell-high-school" target="_blank" rel="noopener">Lowell High School</a>. Lowell is the oldest public high school in California, founded in 1856, a merit-admission public school that has been quietly feeding Silicon Valley for as long as there has been one: <a href="https://en.wikipedia.org/wiki/Bill_Hewlett" target="_blank" rel="noopener">William Hewlett</a>, class of 1930, who co-founded <a href="https://www.hp.com" target="_blank" rel="noopener">Hewlett-Packard</a> in a Palo Alto garage and with it the Valley itself; <a href="https://en.wikipedia.org/wiki/Donald_Fisher" target="_blank" rel="noopener">Don Fisher</a>, who founded <a href="https://www.gap.com" target="_blank" rel="noopener">The Gap</a>; two Nobel laureates in physics, <a href="https://en.wikipedia.org/wiki/Albert_A._Michelson" target="_blank" rel="noopener">Albert Michelson</a> and <a href="https://en.wikipedia.org/wiki/Eric_Allin_Cornell" target="_blank" rel="noopener">Eric Cornell</a>; Justice <a href="https://en.wikipedia.org/wiki/Stephen_Breyer" target="_blank" rel="noopener">Stephen Breyer</a>, Governor <a href="https://en.wikipedia.org/wiki/Pat_Brown" target="_blank" rel="noopener">Pat Brown</a>, <a href="https://en.wikipedia.org/wiki/Dian_Fossey" target="_blank" rel="noopener">Dian Fossey</a>; and, a few years behind me, <a href="https://www.anthropic.com/company" target="_blank" rel="noopener">Dario and Daniela Amodei</a>, classes of 2001 and 2006, who went on to found <a href="https://www.anthropic.com" target="_blank" rel="noopener">Anthropic</a>. It is the largest feeder school to the University of California, and it is the kind of place where a kid from a working family learns early that the bar is high and nobody lowers it for you.</p>
-        <p>Like Graham, I was raised by a single mother and started working in middle school: busboy at a restaurant in Japantown. Two buses across The City from Park Merced, the 28 up 19th Avenue and the 38 down Geary, out the door before six. I learned to scan a room for tea and water running low and refill at a quarter full without being asked, and to set a cup down with a finger touching the table first so it made no sound. Hospitality was the whole game, and an eleven-year-old with a share of the tips can buy his own bat, bag, cleats and glove. In high school it was <a href="https://www.applebees.com" target="_blank" rel="noopener">Applebee's</a>: drive over after baseball or football practice, work the tables until close, home around midnight. Food and hospitality have been a passion ever since.</p>
-        <p>My adult career started in Silicon Valley semiconductor equipment, as a <a href="https://www.kettering.edu" target="_blank" rel="noopener">Kettering</a> co-op at <a href="https://en.wikipedia.org/wiki/Electroglas" target="_blank" rel="noopener">Electroglas</a> in 1996: six months in class in Flint and six months on the factory floor in San Jose every year for five years, and I have never stopped working with my hands. Two engineering degrees from Kettering, a master's in robotics and controls earned part-time at <a href="https://www.scu.edu" target="_blank" rel="noopener">Santa Clara</a>, more than three years inside <a href="https://www.mitsubishielectric.com" target="_blank" rel="noopener">Mitsubishi Electric</a>'s motion-control group in Nagoya, and then fourteen years building Lab2Fab in Fremont from an idea to an acquisition.</p>
-        <p>The through-line is the same, from a Japantown dining room to a Fremont robot shop: find the hard physical problem, build the thing that solves it, and then build the business that pays for it.</p>
-        <div class="why"><span class="k">The why</span><p class="big">Grit earned over a lifetime is worth more shared.</p><p>I'm here to help people grow into their best work and to build great things with them: products, companies, careers. Brew Grit exists so the next founder can borrow that experience instead of paying for it twice.</p></div>
-        <div class="reading"><span class="k">Two books behind the name</span><p>Credit where it is due. <a href="https://www.linkedin.com/in/angeladuckworth/" target="_blank" rel="noopener">Angela Duckworth</a>'s <a href="https://www.angeladuckworth.com" target="_blank" rel="noopener"><em>Grit</em></a> put a name and a body of research to what every founder on this page runs on, and brought it to the front of the conversation. <a href="https://www.linkedin.com/in/simonsinek/" target="_blank" rel="noopener">Simon Sinek</a>'s <a href="https://simonsinek.com" target="_blank" rel="noopener"><em>Start with Why</em></a> is the reason the paragraph above exists. Both shaped how Brew Grit was imagined and built.</p></div>
-      </div>
-      <ol class="timeline">
-        <li><span class="when">– 1996</span><h3>San Francisco · Japantown, <a href="https://www.applebees.com" target="_blank" rel="noopener">Applebee's</a>, <a href="https://www.sfusd.edu/school/lowell-high-school" target="_blank" rel="noopener">Lowell High School</a></h3><p>Born and raised in The City. Started working in middle school, as a busboy in Japantown, waiter at <a href="https://www.applebees.com" target="_blank" rel="noopener">Applebee's</a> through high school. <a href="https://www.sfusd.edu/school/lowell-high-school" target="_blank" rel="noopener">Lowell</a>, founded in 1856, is California's oldest public high school and one of Silicon Valley's original pipelines: HP co-founder <a href="https://en.wikipedia.org/wiki/Bill_Hewlett" target="_blank" rel="noopener">William Hewlett</a>, Gap founder <a href="https://en.wikipedia.org/wiki/Donald_Fisher" target="_blank" rel="noopener">Don Fisher</a>, Nobel physicists <a href="https://en.wikipedia.org/wiki/Albert_A._Michelson" target="_blank" rel="noopener">Albert Michelson</a> and <a href="https://en.wikipedia.org/wiki/Eric_Allin_Cornell" target="_blank" rel="noopener">Eric Cornell</a>, Justice <a href="https://en.wikipedia.org/wiki/Stephen_Breyer" target="_blank" rel="noopener">Stephen Breyer</a> and <a href="https://www.anthropic.com" target="_blank" rel="noopener">Anthropic</a>'s <a href="https://www.anthropic.com/company" target="_blank" rel="noopener">Dario and Daniela Amodei</a> all came through its doors.</p></li>
-        <li><span class="when">1996 – 2001</span><h3><a href="https://www.kettering.edu" target="_blank" rel="noopener">Kettering University</a>, with <a href="https://en.wikipedia.org/wiki/Electroglas" target="_blank" rel="noopener">Electroglas</a> co-op</h3><p><a href="https://www.kettering.edu" target="_blank" rel="noopener">Kettering</a>'s co-op program: six months a year in Flint on the BSEE and BSME, six months a year at <a href="https://en.wikipedia.org/wiki/Electroglas" target="_blank" rel="noopener">Electroglas</a> in San Jose, rotating through IT, field service, manufacturing engineering, supplier development and product engineering. Graduated March 2001.</p></li>
-        <li><span class="when">2001 – 2003</span><h3><a href="https://en.wikipedia.org/wiki/Electroglas" target="_blank" rel="noopener">Electroglas</a>, full time</h3><p>Silicon Valley semiconductor equipment: electrical and controls engineer on 200 and 300 mm wafer inspection systems. Designed the motion control for a sub-micron, 3 m/s linear-motor gantry and led a joint gantry project with <a href="https://en.wikipedia.org/wiki/Adept_Technology" target="_blank" rel="noopener">Adept Robotics</a>.</p></li>
-        <li><span class="when">2002 – 2006</span><h3><a href="https://www.scu.edu" target="_blank" rel="noopener">Santa Clara University</a>, MSME</h3><p>Master's in mechanical engineering, concentrating in robotics, mechatronics and control theory. Mostly part-time while working; one year full-time.</p></li>
-        <li><span class="when">2004 – 2005</span><h3><a href="https://www.valin.com" target="_blank" rel="noopener">Western Technology Marketing</a> (acquired by Valin, 2007)</h3><p>Territory sales manager for motion control and automation, San Jose to the Oregon border, with key accounts at <a href="https://www.medtronic.com" target="_blank" rel="noopener">Medtronic</a>, <a href="https://www.abbott.com" target="_blank" rel="noopener">Abbott</a>, <a href="https://www.gene.com" target="_blank" rel="noopener">Genentech</a>, <a href="https://www.stanford.edu" target="_blank" rel="noopener">Stanford</a> and <a href="https://www6.slac.stanford.edu" target="_blank" rel="noopener">SLAC</a>. Inherited a territory whose top three accounts, about 30% of sales, were moving production offshore; refocused on major accounts and OEMs and grew revenue 45% year over year at one of the highest margins in the company. Won back a previously mismanaged account that became a company top-10 account.</p></li>
-        <li class="key"><span class="when">2005 – 2011</span><h3><a href="https://www.mitsubishielectric.com" target="_blank" rel="noopener">Mitsubishi Electric</a>, San Jose and Nagoya</h3><p>Sales engineer in San Jose, then more than three years at headquarters in Nagoya, Japan, developing motion-control products for global markets and writing the spec for the company's first EtherCAT motion solution. Returned to lead strategic sales into solar and battery manufacturing.</p></li>
-        <li class="key"><span class="when">2011</span><h3>Founded Lab2Fab</h3><p>With co-founder <a href="https://www.linkedin.com/in/derek-pietz-7915062/">Derek Pietz</a>. First and only RIA-certified robot integrator in California. Raised close to $5M.</p></li>
-        <li><span class="when">2016</span><h3>Inc. 5000</h3><p>L2F ranked <a href="https://www.inc.com/profile/l2f" target="_blank" rel="noopener">#237 on the Inc. 5000</a>, the <a href="https://www.scu.edu/business/news/newsmakers/alumni-company-l2f-inc-makes-inc-500.html" target="_blank" rel="noopener">#2 engineering firm in the country</a> and #11 in San Francisco. Revenue up more than 1,000% in three years. Inc. also ran a feature on how we got there.</p></li>
-        <li class="key"><span class="when">2017</span><h3>Acquired by <a href="https://www.middleby.com" target="_blank" rel="noopener">The Middleby Corporation</a></h3><p>Lab2Fab became the innovation arm of the world's largest commercial food-equipment company (NASDAQ: MIDD). Ran it as Division President for eight years.</p></li>
-        <li><span class="when">2016 – present</span><h3><a href="https://www.scu.edu" target="_blank" rel="noopener">Santa Clara University</a></h3><p>Adjunct lecturer in business and engineering. Advisory board, Center for Innovation and Entrepreneurship. Mentor in the California Program for Entrepreneurship.</p></li>
-        <li><span class="when">2025 – 2026</span><h3><a href="https://www.beckhoff.com/en-us/" target="_blank" rel="noopener">Beckhoff Automation USA</a></h3><p>Regional Director, Northwest. Grew the region at more than 50% compound annual growth across semiconductor, robotics and energy accounts.</p></li>
-        <li class="key"><span class="when">2026 – present</span><h3>Brew Grit</h3><p>Founded Brew Grit as a fractional-executive practice for founders in food tech, automation and AI. Current engagement: go-to-market lead at <a href="https://www.usehyphen.com" target="_blank" rel="noopener">Hyphen</a>, the Series A company automating restaurant makelines. Investor and advisor to early-stage hardware founders through <a href="https://www.santaclaraventures.com" target="_blank" rel="noopener">Santa Clara Ventures</a>, the JECA Fund and <a href="https://www.plugandplaytechcenter.com" target="_blank" rel="noopener">Plug and Play</a>.</p></li>
-      </ol>
-    </div>
-    <div class="band" aria-label="Photos from the Lab2Fab years">
-      <figure class="big"><img src="img/robot-lab.jpg" alt="L2F robot lab with Rethink Baxter, Universal Robots and KUKA iiwa arms" data-cap="The L2F robot lab: Baxter, UR and KUKA iiwa"><figcaption>The lab: Baxter, UR, <a href="https://www.kuka.com" target="_blank" rel="noopener">KUKA</a> iiwa</figcaption></figure>
-      <figure class="big"><video src="img/vernon-davis.mp4" poster="img/vernon-davis-still.jpg" muted loop playsinline preload="none" data-cap="Covering Vernon Davis in the L2F lot. Chris Saito, VP of Sales, at QB."></video><span class="play">PLAY · 0:39</span><figcaption>Covering <a href="https://en.wikipedia.org/wiki/Vernon_Davis" target="_blank" rel="noopener">Vernon Davis</a> in the lot; <a href="https://www.linkedin.com/in/csaito/" target="_blank" rel="noopener">Chris Saito</a> at QB</figcaption></figure>
-      <figure><img src="img/shop-floor.jpg" alt="L2F shop floor with several robot cells under construction" data-cap="L2F shop floor, several cells in build"><figcaption>Fremont shop floor</figcaption></figure>
-      <figure><img src="img/inc500.jpg" alt="Framed Inc. 500 plaque, L2F, 2016, No. 237" data-cap="Inc. 500, 2016: L2F ranked No. 237 overall, No. 2 among engineering firms"><figcaption>Inc. 500, 2016</figcaption></figure>
-      <figure><img src="img/l2f-logo-panel.jpg" alt="L2F logo cut through a white machine panel" data-cap="L2F logo cut into a machine panel"><figcaption>Cut into every machine</figcaption></figure>
-      <figure class="big"><img src="img/sushi-five-year.jpg" alt="Shawn's daughter and father-in-law making sushi at the L2F five-year anniversary party" data-cap="L2F five-year anniversary: my daughter and my father-in-law on the sushi line"><figcaption>Five-year party: family sushi line</figcaption></figure>
-      <figure class="big"><img src="img/zume-open-house.jpg" alt="Shawn's two daughters at the Zume Pizza open house" data-cap="My daughters at Zume Pizza's first public open house, in front of the line we built"><figcaption>Zume open house, with my daughters</figcaption></figure>
-      <figure><img src="img/holi-chris-saito.jpg" alt="Shawn Lange and Chris Saito covered in color powder at Holi" data-cap="Holi at L2F with Chris Saito, VP of Sales"><figcaption>Holi, with <a href="https://www.linkedin.com/in/csaito/" target="_blank" rel="noopener">Chris Saito</a></figcaption></figure>
-      <figure><img src="img/blommer-chocolate.jpg" alt="Shawn Lange biting a ten-pound slab of Blommer chocolate" data-cap="Quality control on the Blommer project: one of the 10-pound bars the robots handle all day"><figcaption><a href="https://www.blommer.com" target="_blank" rel="noopener">Blommer</a> QC, personally</figcaption></figure>
-      <figure><img src="img/eoat-laser.jpg" alt="Robot end-of-arm tooling with laser line projector lit" data-cap="End-of-arm tooling with laser line, L2F shop"><figcaption>End-of-arm tooling, laser on</figcaption></figure>
+    <div class="ways" aria-label="How we work">
+      <div><b>Fractional seat</b><p>Monthly retainer, one to three days a week, a title on the org chart and the accountability that goes with it.</p></div>
+      <div><b>Fixed scope</b><p>A defined deliverable with a start and an end: a GTM build, a DFM review, a pilot-to-production plan, a data room.</p></div>
+      <div><b>Advisor for equity</b><p>Light-touch and long-term, for early teams we believe in.</p></div>
+      <div><b>Start with a call</b><p>Thirty minutes, no deck. If Brew Grit is not the right fit we will say so and point you to someone who is.</p></div>
     </div>
   </div>
 </section>
@@ -633,15 +785,28 @@ footer{padding:28px 0 40px}
 <section id="contact" class="contact">
   <div class="wrap">
     <div>
-      <h2>Building something physical?<span> Let's talk.</span></h2>
-      <p class="intro" style="margin-top:20px">Start with a thirty-minute call. Tell us where the company is stuck: the system that will not ship, the pipeline that will not close, the round that will not come together, the hire you cannot land. We will tell you straight whether Brew Grit is the right seat to fill. Based in the San Francisco Bay Area, often in Japan.</p>
+      <h2>Got a problem no hire has fixed?<span> Let's talk.</span></h2>
+      <p class="intro" style="margin-top:20px">Thirty minutes. Tell us where the company is stuck: the system that will not ship, the pipeline that will not close, the round that will not come together, the launch that will not land. We will tell you straight whether Brew Grit is the right seat to fill.</p>
+      <ul class="links">
+        <li><span class="mono">Email</span><a href="mailto:shawn@brewgrit.com">shawn@brewgrit.com</a></li>
+        <li><span class="mono">LinkedIn</span><a href="https://www.linkedin.com/in/shawn-m-lange-63072411/">Shawn M. Lange, Chief Grit Officer</a></li>
+        <li><span class="mono">Based</span><span>San Francisco Bay Area · often in Japan</span></li>
+      </ul>
     </div>
-    <ul class="links">
-      <li><span class="mono">Book a call</span><a href="mailto:shawn@brewgrit.com?subject=Intro%20call%20with%20Brew%20Grit">Email to schedule</a></li>
-      <li><span class="mono">Email</span><a href="mailto:shawn@brewgrit.com">shawn@brewgrit.com</a></li>
-      <li><span class="mono">LinkedIn</span><a href="https://www.linkedin.com/in/shawn-m-lange-63072411/">Shawn M. Lange, Chief Grit Officer</a></li>
-      <li><span class="mono">Patents</span><a href="https://patents.google.com/?inventor=Shawn+Lange&assignee=Lab2Fab">Google Patents</a></li>
-    </ul>
+    <form id="ask" class="ask" novalidate>
+      <div class="row">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Work email<input name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <div class="row">
+        <label>Company<input name="company" autocomplete="organization" required></label>
+        <label>Stage<select name="stage"><option>Pre-seed</option><option>Seed</option><option>Series A</option><option>Series B+</option><option>Established company</option><option>Japanese company entering the U.S.</option><option>Private equity / investor</option></select></label>
+      </div>
+      <label>What is stuck?<textarea name="message" rows="5" required placeholder="What you are trying to do, where it is stuck, and by when it has to work."></textarea></label>
+      <p class="err" id="askErr" role="alert"></p>
+      <button class="btn primary" type="submit">Request a call</button>
+      <p class="mono note">Opens an email to shawn@brewgrit.com from your own email app, ready to send.</p>
+    </form>
   </div>
 </section>
 
@@ -651,8 +816,8 @@ footer{padding:28px 0 40px}
       <div><img src="img/logo.png" alt="Brew Grit phoenix" style="height:56px;width:auto;display:block;margin:4px 0 8px">Website<b>BREWGRIT.COM</b></div>
       <div>Chief Grit Officer<b>Shawn M. Lange</b></div>
       <div>Phoenix &amp; logos<b><a href="https://www.instagram.com/photodocs/" style="text-decoration:none">Photo Doctor Graphics</a></b></div>
-      <div>Rev<b>I.14 · Nov 2026</b></div>
-      <div>Date<b>2026-11-10</b></div>
+      <div>Based<b>USA &amp; Japan</b></div>
+      <div>Contact<b><a href="mailto:shawn@brewgrit.com" style="text-decoration:none">shawn@brewgrit.com</a></b></div>
     </div>
   </div>
 </footer>
@@ -728,6 +893,21 @@ footer{padding:28px 0 40px}
     if(t===lb||t.id==='lbClose'){close();}
   });
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('open'))close();});
+})();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('ask'),err=document.getElementById('askErr');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=function(n){return (f.elements[n].value||'').trim();};
+    if(!v('name')||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email'))||!v('company')||v('message').length<10){
+      err.textContent='Please add your name, a valid work email, your company and a line about what is stuck.';return;}
+    err.textContent='';
+    var subject='Call request: '+v('company')+' ('+v('stage')+')';
+    var body='Name: '+v('name')+'\nEmail: '+v('email')+'\nCompany: '+v('company')+'\nStage: '+v('stage')+'\n\nWhat is stuck:\n'+v('message');
+    window.location.href='mailto:shawn@brewgrit.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  });
 })();
 </script>
 </body>
