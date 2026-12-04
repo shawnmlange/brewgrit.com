@@ -56,7 +56,7 @@
         <li><span class="mono">Based</span><span>San Francisco Bay Area · often in Japan</span></li>
       </ul>
     </div>
-    <form id="ask" class="ask" action="https://formsubmit.co/shawn@brewgrit.com" method="POST" novalidate>
+    <form id="ask" class="ask" action="https://formsubmit.co/410630ae9c27be730c25f62b0767f7b5" method="POST" novalidate>
       <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
       <div class="row">
         <label>Name<input name="name" autocomplete="name" required></label>
@@ -109,7 +109,7 @@
     err.textContent='';btn.disabled=true;btn.textContent='Sending…';
     var data={name:v('name'),email:v('email'),company:v('company'),stage:v('stage'),message:v('message'),
       _subject:'Call request: '+v('company')+' ('+v('stage')+')',_replyto:v('email'),_template:'table'};
-    fetch('https://formsubmit.co/ajax/shawn@brewgrit.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+    fetch('https://formsubmit.co/ajax/410630ae9c27be730c25f62b0767f7b5',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
       .then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)!=='true')throw new Error(j.message||'send failed');});})
       .then(function(){Array.prototype.forEach.call(f.querySelectorAll('.row,label,button,.note'),function(x){x.hidden=true;x.style.display='none';});ok.hidden=false;})
       .catch(function(){btn.disabled=false;btn.textContent='Request a call';
