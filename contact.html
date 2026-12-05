@@ -56,7 +56,7 @@
         <li><span class="mono">Based</span><span>San Francisco Bay Area · often in Japan</span></li>
       </ul>
     </div>
-    <form id="ask" class="ask" action="https://formsubmit.co/410630ae9c27be730c25f62b0767f7b5" method="POST" novalidate>
+    <form id="ask" class="ask" novalidate>
       <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
       <div class="row">
         <label>Name<input name="name" autocomplete="name" required></label>
@@ -99,6 +99,7 @@
 <script src="js/site.js"></script>
 <script>
 (function(){
+  var ENDPOINT='https://script.google.com/macros/s/AKfycbyCr8mLLLIs8XDY0GI5IiD29j75_tO1wJ_shS4eLEzysivzrZzFZI3sfXROI1gDyfqy9w/exec';
   var f=document.getElementById('ask'),err=document.getElementById('askErr'),ok=document.getElementById('askSent'),btn=f.querySelector('button[type=submit]');
   f.addEventListener('submit',function(e){
     e.preventDefault();
@@ -107,10 +108,10 @@
     if(!v('name')||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email'))||!v('company')||v('message').length<10){
       err.textContent='Please add your name, a valid work email, your company and a line about what is stuck.';return;}
     err.textContent='';btn.disabled=true;btn.textContent='Sending…';
-    var data={name:v('name'),email:v('email'),company:v('company'),stage:v('stage'),message:v('message'),
-      _subject:'Call request: '+v('company')+' ('+v('stage')+')',_replyto:v('email'),_template:'table'};
-    fetch('https://formsubmit.co/ajax/410630ae9c27be730c25f62b0767f7b5',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
-      .then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)!=='true')throw new Error(j.message||'send failed');});})
+    var data={name:v('name'),email:v('email'),company:v('company'),stage:v('stage'),message:v('message'),page:location.pathname};
+    // Apps Script web app. text/plain keeps this a "simple" request (no CORS preflight, which Apps Script cannot answer).
+    fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data),redirect:'follow'})
+      .then(function(r){return r.json().then(function(j){if(!r.ok||j.success!==true)throw new Error(j.message||'send failed');});})
       .then(function(){Array.prototype.forEach.call(f.querySelectorAll('.row,label,button,.note'),function(x){x.hidden=true;x.style.display='none';});ok.hidden=false;})
       .catch(function(){btn.disabled=false;btn.textContent='Request a call';
         err.innerHTML='That did not go through. Please email <a href="mailto:shawn@brewgrit.com">shawn@brewgrit.com</a> directly.';});
